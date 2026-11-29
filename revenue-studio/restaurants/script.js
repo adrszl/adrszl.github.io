@@ -101,3 +101,5 @@ const menu=document.querySelector(".menu-toggle");const nav=document.querySelect
 })();
 
 translations.en.closingLink="Build my restaurant quote ↗";translations.en.closingContact="Prefer to talk first? Get in touch ↗";translations.pl.closingLink="Przygotuj indywidualną wycenę ↗";translations.pl.closingContact="Wolisz najpierw porozmawiać? Skontaktuj się ↗";
+
+applyLanguage(preferred);
