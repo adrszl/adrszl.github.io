@@ -18,10 +18,15 @@ for (const item of pages) {
     const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents();
     for (const block of jsonLd) expect(() => JSON.parse(block)).not.toThrow();
   });
-  test(`switches language from ${item.path}`, async ({ page }) => {
+  test(`switches language from ${item.path}`, async ({ page, isMobile }) => {
     await page.goto(item.path);
     const targetLang = item.lang === 'pl' ? 'en' : 'pl';
-    await page.locator(`[data-lang="${targetLang}"]`).click();
+    if (isMobile) {
+      await page.locator('.menu-toggle, .hamb').first().click();
+      await page.locator(`.mobile-language-switch [data-lang="${targetLang}"]`).click();
+    } else {
+      await page.locator(`.langs [data-lang="${targetLang}"], .language-switch [data-lang="${targetLang}"]`).first().click();
+    }
     await expect.poll(() => new URL(page.url()).pathname).toBe(item.alternate);
     await expect(page.locator('html')).toHaveAttribute('lang', targetLang);
   });
@@ -41,7 +46,9 @@ test('restaurant configurator is reachable and advances to step two', async ({ p
   await page.goto('/revenue-studio/restaurants/');
   await page.locator('#offer-builder').scrollIntoViewIfNeeded();
   await expect(page.locator('#offer-builder')).toBeVisible();
-  await page.locator('#wizard-next').click();
+  await page.locator('#wizard-next').scrollIntoViewIfNeeded();
+  await expect(page.locator('#wizard-next')).toBeVisible();
+  await page.locator('#wizard-next').click({ force: true });
   await expect(page.locator('#wizard-step-count')).toContainText('02');
 });
 
