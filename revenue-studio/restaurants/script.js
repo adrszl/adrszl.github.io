@@ -80,7 +80,7 @@ const menu=document.querySelector(".menu-toggle");const nav=document.querySelect
  document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>applyOfferLanguage(button.dataset.lang)));
  const initial=document.documentElement.lang==="pl"?"pl":"en";applyOfferLanguage(initial);render();
 })();
-/* Accessible side rails: section-aware SVG progress and keyboard-operable navigation. */
+/* Sticky rails: continuous scroll progress and reliable section navigation. */
 (() => {
  const sections=["solutions","offer-builder","process","fit"].map(id=>document.getElementById(id)).filter(Boolean);
  const links=[...document.querySelectorAll("[data-rail-target]")];
@@ -89,17 +89,22 @@ const menu=document.querySelector(".menu-toggle");const nav=document.querySelect
  const step=document.querySelector("[data-rail-step]");
  const next=document.querySelector("[data-rail-next]");
  const glyph=document.querySelector("[data-rail-glyph]");
+ const atmosphere=document.querySelector(".scroll-atmosphere svg");
  if(!sections.length||!progress||!current||!step||!next)return;
- const circumference=2*Math.PI*46;progress.style.strokeDasharray=String(circumference);progress.style.strokeDashoffset=String(circumference);
- const names={pl:["Rozwiązania","Konfigurator","Proces","Dla kogo"],en:["Solutions","Configurator","Process","Who it's for"]};
- let active=0;
- const render=index=>{active=Math.max(0,Math.min(index,sections.length-1));const ratio=(active+1)/sections.length;progress.style.strokeDashoffset=String(circumference*(1-ratio));step.textContent=String(active+1).padStart(2,"0")+" / "+String(sections.length).padStart(2,"0");current.textContent=(names[document.documentElement.lang]||names.en)[active];links.forEach(link=>{const selected=link.dataset.railTarget===sections[active].id;link.classList.toggle("is-active",selected);if(selected)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current")});if(glyph){glyph.dataset.step=String(active+1);glyph.innerHTML=active===0?'<path d="M35 72 L60 42 L85 72 M44 72 H76 M50 82 H70"/>' : active===1?'<rect x="35" y="32" width="50" height="56" rx="6"/><path d="M45 47 H75 M45 59 H75 M45 71 H64"/>' : active===2?'<path d="M60 30 L82 42 V68 L60 90 L38 68 V42 Z"/><path d="M48 60 L57 69 L74 51"/>' : '<path d="M36 77 L48 62 L58 70 L82 43"/><path d="M70 43 H82 V55"/>'}}
- next.onclick=()=>sections[(active+1)%sections.length].scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
- if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);if(visible.length)render(sections.indexOf(visible[0].target))},{rootMargin:"-28% 0px -52% 0px",threshold:[0,.15,.35,.6]});sections.forEach(section=>observer.observe(section));}else{window.addEventListener("scroll",()=>{let best=0;sections.forEach((section,index)=>{if(section.getBoundingClientRect().top<window.innerHeight*.48)best=index});render(best)},{passive:true})}
- document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>render(active)));
- render(0);
+ const circumference=2*Math.PI*46;
+ progress.style.strokeDasharray=String(circumference);
+ const names={pl:["Rozwiązania","Konfigurator","Proces","Dla kogo"],en:["Solutions","Configurator","Process","Who it is for"]};
+ let active=0,frame=0;
+ const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const renderSection=index=>{active=Math.max(0,Math.min(index,sections.length-1));current.textContent=(names[document.documentElement.lang]||names.en)[active];links.forEach(link=>{const selected=link.dataset.railTarget===sections[active].id;link.classList.toggle("is-active",selected);if(selected)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current")});if(glyph){glyph.dataset.step=String(active+1);glyph.innerHTML=active===0?'<path d="M35 72 L60 42 L85 72 M44 72 H76 M50 82 H70"/>':active===1?'<rect x="35" y="32" width="50" height="56" rx="6"/><path d="M45 47 H75 M45 59 H75 M45 71 H64"/>':active===2?'<path d="M60 30 L82 42 V68 L60 90 L38 68 V42 Z"/><path d="M48 60 L57 69 L74 51"/>':'<path d="M36 77 L48 62 L58 70 L82 43"/><path d="M70 43 H82 V55"/>'}};
+ const updateScroll=()=>{frame=0;const max=Math.max(1,document.documentElement.scrollHeight-window.innerHeight);const ratio=Math.max(0,Math.min(1,window.scrollY/max));progress.style.strokeDashoffset=String(circumference*(1-ratio));step.textContent=Math.round(ratio*100)+"%";if(atmosphere)atmosphere.style.transform="translate3d(0,"+(window.scrollY*(reduced?.025:.12))+"px,0)";let nearest=0;sections.forEach((section,index)=>{if(section.getBoundingClientRect().top<=window.innerHeight*.36)nearest=index});renderSection(nearest)};
+ const onScroll=()=>{if(!frame)frame=requestAnimationFrame(updateScroll)};
+ links.forEach((link,index)=>link.addEventListener("click",event=>{const target=sections.find(section=>section.id===link.dataset.railTarget);if(!target)return;event.preventDefault();renderSection(index);window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-96,behavior:reduced?"auto":"smooth"})}));
+ next.addEventListener("click",()=>{const target=sections[Math.min(active+1,sections.length-1)]||sections[0];target.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"})});
+ window.addEventListener("scroll",onScroll,{passive:true});window.addEventListener("resize",onScroll);
+ document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>renderSection(active)));
+ updateScroll();
 })();
-
 translations.en.closingLink="Build my restaurant quote ↗";translations.en.closingContact="Prefer to talk first? Get in touch ↗";translations.pl.closingLink="Przygotuj indywidualną wycenę ↗";translations.pl.closingContact="Wolisz najpierw porozmawiać? Skontaktuj się ↗";
 
 applyLanguage(preferred);
