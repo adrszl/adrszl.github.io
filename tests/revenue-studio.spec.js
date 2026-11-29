@@ -15,6 +15,8 @@ for (const item of pages) {
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="alternate"][hreflang="pl"]')).toHaveCount(1);
     await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveCount(1);
+    const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents();
+    for (const block of jsonLd) expect(() => JSON.parse(block)).not.toThrow();
   });
   test(`switches language from ${item.path}`, async ({ page }) => {
     await page.goto(item.path);
