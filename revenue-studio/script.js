@@ -73,6 +73,36 @@ const menu=document.querySelector(".hamb"),nav=document.querySelector("nav");men
 })();
 
 
+
+/* Hotel service teaser — bilingual copy; public announcement only, no modal. */
+(() => {
+ const hotelCopy = {
+  en: {
+   hotelEyebrow:"NEW SERVICE · COMING SOON",
+   hotelTitle:"Hotel websites & direct booking experiences.",
+   hotelText:"We're preparing a dedicated service for hotels and accommodation providers — from refined websites and room showcases to direct booking journeys and integrations with the systems your team already uses.",
+   hotelTag1:"Hotel websites",
+   hotelTag2:"Direct bookings",
+   hotelTag3:"Booking system integrations",
+   hotelStatus:"A NEW REVENUE STUDIO SERVICE",
+   hotelComing:"COMING SOON"
+  },
+  pl: {
+   hotelEyebrow:"NOWA USŁUGA · JUŻ WKRÓTCE",
+   hotelTitle:"Strony internetowe i rezerwacje bezpośrednie dla hoteli.",
+   hotelText:"Przygotowujemy ofertę dla hoteli i obiektów noclegowych — od dopracowanych stron i prezentacji pokoi po wygodne rezerwacje bezpośrednie oraz integracje z systemami, z których korzysta Twój zespół.",
+   hotelTag1:"Strony hoteli",
+   hotelTag2:"Rezerwacje bezpośrednie",
+   hotelTag3:"Integracje systemów rezerwacji",
+   hotelStatus:"NOWA USŁUGA REVENUE STUDIO",
+   hotelComing:"JUŻ WKRÓTCE"
+  }
+ };
+ Object.assign(copy.en, hotelCopy.en);
+ Object.assign(copy.pl, hotelCopy.pl);
+ setLang(document.documentElement.lang || "en", false);
+})();
+
 /* Restaurant service expansion dialog */
 (() => {
  const dialog = document.getElementById("restaurant-details");
