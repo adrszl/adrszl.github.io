@@ -7,7 +7,9 @@ module.exports = {
         'http://127.0.0.1:4174/revenue-studio/',
         'http://127.0.0.1:4174/revenue-studio/en.html',
         'http://127.0.0.1:4174/revenue-studio/restaurants/',
-        'http://127.0.0.1:4174/revenue-studio/restaurants/en.html'
+        'http://127.0.0.1:4174/revenue-studio/restaurants/en.html',
+        'http://127.0.0.1:4174/revenue-studio/poznan/',
+        'http://127.0.0.1:4174/revenue-studio/lubon/'
       ],
       numberOfRuns: 1
     },
