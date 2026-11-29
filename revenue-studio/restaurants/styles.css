@@ -97,3 +97,30 @@ a.btn:active,.package-cta:active,.builder-submit:active,.preset-card:active,.cho
 .mobile-language-switch{display:none}
 @media(max-width:680px){.glow{width:68vw;height:68vw;filter:blur(85px);opacity:.09}.glow--one{top:-15vw;left:-28vw}.glow--two{top:48vh;right:-28vw}.site-header nav .mobile-language-switch{display:flex;align-items:center;gap:12px;padding-top:8px;border-top:1px solid #ffffff18;width:100%}.mobile-language-switch button{background:none;border:0;color:#cbb8dc;font:600 12px "Space Grotesk";padding:4px 0}.mobile-language-switch button:hover{color:#fff}.scroll-atmosphere{opacity:.11}}
 @media(prefers-reduced-motion:reduce){.scroll-atmosphere svg{transition:none}}
+
+
+/* Mobile viewport guard: clip decorative overflow while keeping all content responsive. */
+@media(max-width:1024px){
+  html,body{width:100%;max-width:100%;overflow-x:clip}
+  body{min-width:0}
+  main,.wrap,.site-header,.hero,.intro-grid,.package-grid,.builder-layout,.builder-main,.builder-aside,.steps,.fit-section,.local-search-section,.closing-inner{min-width:0;max-width:100%}
+  img,svg,video,canvas{max-width:100%}
+  .hero-copy,.hero-visual,.section-heading,.package,.wizard,.wizard-result,.builder-aside,.fit-copy,.fit-points,.local-search-section__top,.local-search-section__copy{min-width:0}
+}
+
+/* Let the violet contour artwork softly show through only the full-width bands. */
+.intro-band{
+  background:linear-gradient(100deg,rgba(13,7,24,.84),rgba(18,9,30,.78));
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+}
+.process-section{
+  background:linear-gradient(180deg,rgba(11,6,24,.84),rgba(9,5,17,.78));
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+}
+.closing-band{
+  background:radial-gradient(ellipse at 80% 40%,rgba(80,18,119,.27),transparent 55%),rgba(11,6,21,.82);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+}
