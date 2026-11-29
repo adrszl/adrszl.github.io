@@ -56,3 +56,11 @@ test('local Poznań and Luboń landing pages expose city-specific SEO', async ({
     await expect(page.locator('main')).toContainText(city === 'poznan' ? 'Poznań' : 'Luboń');
   }
 });
+
+test('local landing pages pass automated accessibility scan', async ({ page }) => {
+  for (const city of ['poznan', 'lubon']) {
+    await page.goto(`/revenue-studio/${city}/`);
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
+    expect(results.violations, JSON.stringify(results.violations, null, 2)).toEqual([]);
+  }
+});
