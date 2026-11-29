@@ -41,3 +41,5 @@ jobs:
 # Keep browser and Lighthouse validation scoped to Revenue Studio changes.
 
 # Re-run checks after local language-link contrast fix.
+
+# Re-run after making restaurant language selection directly accessible on mobile.
