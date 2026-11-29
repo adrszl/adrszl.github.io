@@ -38,3 +38,4 @@ jobs:
           node-version: 22
       - run: npm install
       - run: npx lhci autorun
+# Keep browser and Lighthouse validation scoped to Revenue Studio changes.
