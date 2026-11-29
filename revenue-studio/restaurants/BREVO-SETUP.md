@@ -1,0 +1,60 @@
+# Brevo — restaurant offer signup
+
+The restaurant page is hosted on GitHub Pages, so the Brevo API key must never be placed in browser code. The included `worker.js` is a Cloudflare Worker endpoint. It validates the signup, adds/updates the contact in the existing list, stores the configurator selections, and sends a personalized transactional email.
+
+## Existing Brevo list
+
+Use the existing **Revenue Studio Newsletter** list. Do not create a duplicate list.
+
+## Create contact attributes
+
+In Brevo open Settings → Contacts → Contact attributes. Create the following Normal attributes with type Text (use the exact uppercase names):
+
+- `RS_PACKAGE`
+- `RS_PRICE`
+- `RS_VENUE`
+- `RS_GOAL`
+- `RS_FULFILMENT`
+- `RS_OPERATIONS`
+- `RS_MATERIALS`
+- `RS_MENU_SIZE`
+- `RS_SELECTION_SUMMARY`
+- `RS_RECOMMENDATIONS`
+
+The configurator summary and optional recommendations are stored as text, while the separate fields allow filtering and segmentation.
+
+## Deploy the Cloudflare Worker
+
+Deploy `worker.js` as a Cloudflare Worker and configure:
+
+- `BREVO_LIST_ID` — numeric ID of the existing Revenue Studio Newsletter list.
+- `BREVO_SENDER_EMAIL` — verified sender email address in Brevo.
+
+Add `BREVO_API_KEY` as a Worker secret. Never commit the key to Git or put it in frontend JavaScript.
+
+Then set the Worker URL immediately before `script.js` in `index.html`:
+
+```html
+<script>window.RESTAURANT_LEAD_ENDPOINT = 'https://YOUR-WORKER.workers.dev';</script>
+<script src="script.js"></script>
+```
+
+The Worker currently accepts requests only from `https://adrszl.github.io`. If the site is moved to a custom domain, update the origin allowlist in `worker.js`.
+
+## Email content
+
+The email is bilingual (Polish/English) and includes the recommended package, its net starting price, VAT note, every configurator choice, and optional recommendations based on the answers:
+
+- Website: **4,900 PLN net**
+- Online ordering: **9,900 PLN net**
+- Custom restaurant platform: **from 29,900 PLN net**
+
+Prices are not rendered on the public website. The signup form requires explicit consent for the Revenue Studio newsletter and personalized offer.
+
+## Production verification
+
+1. Create the attributes above.
+2. Confirm the numeric list ID and verified sender in Brevo.
+3. Deploy the Worker and set `RESTAURANT_LEAD_ENDPOINT`.
+4. Test a new address and an address already present in the list.
+5. Verify list membership, all attributes, Polish and English email rendering, and inbox/spam delivery.
