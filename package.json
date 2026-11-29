@@ -7,7 +7,7 @@
     "start": "harp server --port $PORT",
     "test": "playwright test",
     "test:browser": "playwright test",
-    "test:visual": "playwright test"
+    "test:visual": "playwright test --config=playwright.config.mjs"
   },
   "author": "Adrian Szlegel",
   "license": "ISC",
