@@ -173,3 +173,12 @@ button:active,a.btn:active,.package-cta:active,.builder-submit:active,.preset-ca
 .local-seo__links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:18px}.local-seo__links .local-seo__link{margin-top:0}
 
 .mobile-language-switch{display:none}@media(max-width:760px){nav.nav-open .mobile-language-switch{display:flex;align-items:center;gap:12px;padding:10px 0 0;border-top:1px solid #ffffff18;width:100%}.mobile-language-switch button{background:none;border:0;color:#cbb8dc;font:600 12px "Space Grotesk";padding:4px 0}.mobile-language-switch button:hover{color:#fff}}
+
+
+/* Mobile viewport guard: prevent subtle horizontal page drift without changing layout. */
+@media(max-width:850px){
+  html,body{width:100%;max-width:100%;overflow-x:clip}
+  body{min-width:0}
+  main,.wrap,header,.hero,.two,.approach,.three,.product,.contact,.product--tool,.tool-visual,.tool-window{min-width:0;max-width:100%}
+  img,svg,video,canvas{max-width:100%}
+}
