@@ -44,3 +44,15 @@ test('restaurant configurator is reachable and advances to step two', async ({ p
   await page.locator('#wizard-next').click();
   await expect(page.locator('#wizard-step-count')).toContainText('02');
 });
+
+test('local Poznań and Luboń landing pages expose city-specific SEO', async ({ page }) => {
+  for (const city of ['poznan', 'lubon']) {
+    await page.goto(`/revenue-studio/${city}/`);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
+    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', new RegExp(city));
+    const jsonLd = await page.locator('script[type="application/ld+json"]').textContent();
+    expect(() => JSON.parse(jsonLd)).not.toThrow();
+    await expect(page.locator('main')).toContainText(city === 'poznan' ? 'Poznań' : 'Luboń');
+  }
+});
