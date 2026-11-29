@@ -156,3 +156,13 @@
 
 /* SEO content block and keyboard accessibility. */
 .skip-link{position:fixed;z-index:10000;top:12px;left:12px;transform:translateY(-160%);padding:12px 16px;border-radius:8px;background:#fff;color:#160d20;font-weight:700}.skip-link:focus{transform:translateY(0)}:focus-visible{outline:2px solid #d69bff;outline-offset:4px}.local-seo{position:relative;padding:82px 0 94px;border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}.local-seo__eyebrow{color:#c17aff;font:600 10px 'Space Grotesk';letter-spacing:.18em}.local-seo h2{max-width:780px;margin:18px 0;font:600 clamp(32px,4vw,48px)/1.12 'Space Grotesk';letter-spacing:-.045em}.local-seo>p{max-width:850px;color:#b8b1c7;font-size:16px;line-height:1.9}.local-seo__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:32px 0}.local-seo__grid article{padding:22px;border:1px solid #ffffff18;border-radius:12px;background:#ffffff05}.local-seo__grid h3{font-size:17px}.local-seo__grid p{color:#b8b1c7;font-size:14px;line-height:1.8}.local-seo__area{font-size:14px!important}.local-seo__link{display:inline-flex;margin-top:12px;color:#d4a3ff;font-weight:700;font-size:14px}@media(max-width:760px){.local-seo{padding:58px 0}.local-seo__grid{grid-template-columns:1fr}.local-seo__grid article{padding:18px}}
+
+/* Consistent, tactile lift interaction for interactive elements. */
+a,button,[role="button"],input[type="submit"]{-webkit-tap-highlight-color:transparent}
+a.btn,a.simple,.service-upcoming__expand,.restaurant-dialog__cta,.outline-link,.local-search-section__link,button,.package-cta,.builder-submit,.preset-card,.choice,.wizard-next,.wizard-back,.scroll-rail__next{transition:transform .22s cubic-bezier(.2,.75,.25,1),box-shadow .22s,border-color .22s,background-color .22s}
+a.btn:hover,button:hover,.service-upcoming__expand:hover,.restaurant-dialog__cta:hover,.outline-link:hover,.package-cta:hover,.builder-submit:hover,.preset-card:hover,.choice:hover,.wizard-next:hover,.wizard-back:hover,.scroll-rail__next:hover{transform:translateY(-3px)}
+a.simple:hover,.local-search-section__link:hover{transform:translateY(-2px);display:inline-flex}
+button:active,a.btn:active,.package-cta:active,.builder-submit:active,.preset-card:active,.choice:active{transform:translateY(-1px) scale(.99)}
+@media(hover:none){a:hover,button:hover,[role="button"]:hover{transform:none!important}}
+@media(prefers-reduced-motion:reduce){a,button,[role="button"],input[type="submit"]{transition:none!important}a:hover,button:hover,[role="button"]:hover{transform:none!important}}
+.contact-card .btn{max-width:100%;text-align:center;line-height:1.5;padding:12px 20px}
