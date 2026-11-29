@@ -134,3 +134,19 @@
 .restaurant-dialog.is-closing::backdrop{background:rgba(4,2,9,0);backdrop-filter:blur(0)}
 @media(max-width:760px){.restaurant-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px)}.restaurant-dialog__panel{max-height:calc(100dvh - 16px);padding:25px 17px}.restaurant-dialog__gallery{grid-template-columns:1fr;gap:13px;margin:24px 0 32px}.restaurant-dialog__visual-card img{aspect-ratio:16/9}.restaurant-dialog__team{grid-template-columns:1fr;gap:20px}.restaurant-dialog__optional{padding:20px 16px}.restaurant-dialog__optional-grid{grid-template-columns:1fr;gap:10px}.restaurant-dialog__features{grid-template-columns:1fr;gap:20px}.restaurant-dialog__footer{align-items:stretch;flex-direction:column}.restaurant-dialog__cta{width:100%}}
 @media(prefers-reduced-motion:reduce){.restaurant-dialog[open],.restaurant-dialog.is-closing{animation:none}.restaurant-dialog::backdrop{transition:none!important}}
+
+/* Upcoming hotel service teaser — intentionally no modal or CTA until the offer is ready. */
+.service-upcoming--hotel{
+  margin-top:16px;
+  background:radial-gradient(ellipse at 12% 50%,#4b247b30,transparent 46%),radial-gradient(ellipse at 88% 50%,#7219ad38,transparent 48%),linear-gradient(120deg,#120c20,#0b0712);
+}
+.service-upcoming--hotel:before{
+  background:linear-gradient(#8e6cff,#c17aff);
+}
+.service-upcoming--hotel .service-upcoming__status{
+  align-items:center;
+  text-align:center;
+}
+@media(max-width:680px){
+  .service-upcoming--hotel .service-upcoming__status{align-items:flex-start;text-align:left}
+}
