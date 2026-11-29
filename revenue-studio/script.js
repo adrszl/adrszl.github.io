@@ -169,3 +169,5 @@ Object.assign(copy.en,restaurantExtendedCopy.en);Object.assign(copy.pl,restauran
  dialog.addEventListener("cancel",event=>{event.preventDefault();if(!closing){closing=true;dialog.classList.add("is-closing");window.setTimeout(finishClose,380);}});
  dialog.addEventListener("close",()=>{dialog.classList.remove("is-closing");closing=false;});
 })();
+
+copy.en.midCtaEyebrow="A GOOD NEXT STEP";copy.en.midCtaTitle="Have a project in mind? Let's shape the right solution.";copy.en.midCtaText="Tell us what you want to improve. Explore a focused solution or start a direct conversation with the team.";copy.en.midCtaBuilder="Explore the restaurant configurator ↗";copy.en.midCtaContact="Start a conversation ↗";copy.pl.midCtaEyebrow="DOBRY PIERWSZY KROK";copy.pl.midCtaTitle="Masz pomysł na projekt? Dobierzmy właściwe rozwiązanie.";copy.pl.midCtaText="Opowiedz, co chcesz usprawnić. Zobacz konfigurator albo porozmawiaj bezpośrednio z naszym zespołem.";copy.pl.midCtaBuilder="Przejdź do konfiguratora ↗";copy.pl.midCtaContact="Porozmawiajmy o projekcie ↗";
