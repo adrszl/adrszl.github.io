@@ -27,8 +27,14 @@ The configurator summary and optional recommendations are stored as text, while 
 
 Deploy `worker.js` as a Cloudflare Worker and configure:
 
-- `BREVO_LIST_ID` — numeric ID of the existing Revenue Studio Newsletter list.
-- `BREVO_SENDER_EMAIL` — verified sender email address in Brevo.
+- `BREVO_LIST_ID` — `3` (Revenue Studio Newsletter).
+- `BREVO_SENDER_EMAIL` — `adrian.szlegel@hotmail.com` (the address supplied for the current sender; use only after Brevo shows it as verified).
+
+### Where to find these values
+
+1. **List ID:** open Brevo → **Contacts → Lists** and find **Revenue Studio Newsletter**. The screenshot confirms the list ID is **3**.
+2. **Sender email:** open **Settings → Senders, Domains & IPs → Senders**. Use `adrian.szlegel@hotmail.com`, which you supplied as the replacement sender. Confirm Brevo marks it verified before sending production mail. This is the address recipients will see as the sender of the personalized offer.
+3. Do not send or commit your Brevo API key. It must be added only as the Cloudflare Worker secret `BREVO_API_KEY`.
 
 Add `BREVO_API_KEY` as a Worker secret. Never commit the key to Git or put it in frontend JavaScript.
 
