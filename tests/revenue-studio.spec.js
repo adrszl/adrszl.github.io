@@ -21,7 +21,9 @@ for (const item of pages) {
   test(`switches language from ${item.path}`, async ({ page, isMobile }) => {
     await page.goto(item.path);
     const targetLang = item.lang === 'pl' ? 'en' : 'pl';
-    if (isMobile) {
+    if (isMobile && item.path.includes('/restaurants/')) {
+      await page.locator(`.header-actions .language-switch [data-lang="${targetLang}"]`).click();
+    } else if (isMobile) {
       await page.locator('.menu-toggle, .hamb').first().click();
       await page.locator(`.mobile-language-switch [data-lang="${targetLang}"]`).click();
     } else {
