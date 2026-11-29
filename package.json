@@ -4,7 +4,9 @@
   "description": "This is a personal portfolio page of Adrian Szlegel",
   "main": "index.html",
   "scripts": {
-    "start": "harp server --port $PORT"
+    "start": "harp server --port $PORT",
+    "test": "playwright test",
+    "test:browser": "playwright test"
   },
   "author": "Adrian Szlegel",
   "license": "ISC",
@@ -14,5 +16,11 @@
     "jquery": "^3.4.1",
     "popper": "^1.0.1",
     "popper.js": "^1.14.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@axe-core/playwright": "^4.10.2",
+    "@lhci/cli": "^0.15.1",
+    "http-server": "^14.1.1"
   }
 }
