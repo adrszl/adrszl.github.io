@@ -124,3 +124,20 @@ a.btn:active,.package-cta:active,.builder-submit:active,.preset-card:active,.cho
   -webkit-backdrop-filter:blur(8px);
   backdrop-filter:blur(8px);
 }
+
+/* Companion cards: separate floating panels that extend the side-rail stack. */
+.rail-companion{position:fixed;z-index:19;top:calc(50% + 225px);width:224px;padding:17px 18px;border:1px solid #ffffff18;border-radius:14px;background:linear-gradient(155deg,rgba(26,14,39,.94),rgba(10,6,18,.92));box-shadow:0 16px 48px #0007;backdrop-filter:blur(16px);color:#e9def4;animation:rail-companion-in .7s cubic-bezier(.2,.8,.2,1) both}
+.rail-companion:before{content:'';position:absolute;z-index:-1;inset:8px -8px -9px 8px;border:1px solid #a95bdf28;border-radius:14px;background:linear-gradient(145deg,#24133388,#0b071488);transform:rotate(-2deg)}
+.rail-companion--left{left:max(18px,calc((100vw - 1160px)/2 - 310px));animation-delay:.08s}
+.rail-companion--right{right:max(18px,calc((100vw - 1160px)/2 - 310px));animation-delay:.16s}
+.rail-companion__eyebrow{display:block;margin-bottom:9px;color:#bd7af0;font:600 8px 'Space Grotesk';letter-spacing:.16em}
+.rail-companion>strong{display:block;margin-bottom:13px;font:600 13px/1.35 'Space Grotesk';letter-spacing:-.02em}
+.rail-companion__metric{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #ffffff10;color:#e5d8ef;font-size:10px;line-height:1.35}
+.rail-companion__metric>b{display:grid;place-items:center;flex:0 0 25px;height:25px;border:1px solid #9d5acb55;border-radius:7px;background:#a64bff13;color:#d9a8ff;font:600 10px 'Space Grotesk'}
+.rail-companion__metric small,.rail-companion__timeline small{display:block;margin-top:3px;color:#9888a7;font-size:9px}
+.rail-companion__timeline{position:relative;display:flex;gap:10px;padding:7px 0;color:#e5d8ef;font-size:10px}
+.rail-companion__timeline i{position:relative;flex:0 0 9px;width:9px;height:9px;margin-top:3px;border:2px solid #bd78ee;border-radius:50%;box-shadow:0 0 10px #a64bff55}
+.rail-companion__timeline:not(:last-child) i:after{content:'';position:absolute;top:8px;left:2px;width:1px;height:30px;background:linear-gradient(#a95bdf88,#a95bdf10)}
+@keyframes rail-companion-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1750px){.rail-companion{display:none}}
+@media(prefers-reduced-motion:reduce){.rail-companion{animation:none}}
