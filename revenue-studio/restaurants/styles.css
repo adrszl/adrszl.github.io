@@ -12,7 +12,7 @@
 .builder-heading h2{font-size:clamp(34px,4vw,50px);line-height:1.08;letter-spacing:-.055em;margin:16px 0}
 .builder-heading h2 em{font-style:normal;color:#bd62ff}
 .builder-heading>p{max-width:620px;color:#a99fb5;font-size:13px;line-height:1.85}
-.builder-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start}
+.builder-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:36px;align-items:start}
 .builder-main{min-width:0}
 .builder-presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
 .preset-card{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:120px;padding:16px;border:1px solid #39234b;border-radius:10px;background:#100a19;color:#e9dff1;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
@@ -110,17 +110,17 @@ a.btn:active,.package-cta:active,.builder-submit:active,.preset-card:active,.cho
 
 /* Let the violet contour artwork softly show through only the full-width bands. */
 .intro-band{
-  background:linear-gradient(100deg,rgba(13,7,24,.84),rgba(18,9,30,.78));
+  background:linear-gradient(100deg,rgba(13,7,24,.64),rgba(18,9,30,.58));
   -webkit-backdrop-filter:blur(8px);
   backdrop-filter:blur(8px);
 }
 .process-section{
-  background:linear-gradient(180deg,rgba(11,6,24,.84),rgba(9,5,17,.78));
+  background:linear-gradient(180deg,rgba(11,6,24,.66),rgba(9,5,17,.58));
   -webkit-backdrop-filter:blur(8px);
   backdrop-filter:blur(8px);
 }
 .closing-band{
-  background:radial-gradient(ellipse at 80% 40%,rgba(80,18,119,.27),transparent 55%),rgba(11,6,21,.82);
+  background:radial-gradient(ellipse at 80% 40%,rgba(80,18,119,.22),transparent 55%),rgba(11,6,21,.62);
   -webkit-backdrop-filter:blur(8px);
   backdrop-filter:blur(8px);
 }
