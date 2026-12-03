@@ -64,3 +64,9 @@ Prices are not rendered on the public website. The signup form requires explicit
 3. Deploy the Worker and set `RESTAURANT_LEAD_ENDPOINT`.
 4. Test a new address and an address already present in the list.
 5. Verify list membership, all attributes, Polish and English email rendering, and inbox/spam delivery.
+
+## Restaurant add-on pricing
+
+The internal source of truth for add-ons and out-of-package work is [ADDON-PRICING.md](./ADDON-PRICING.md). The public page must not display these prices. The Cloudflare Worker resolves recommendations from its own allowlisted catalogue and includes the relevant price or range in the personalized email; it does not trust browser-supplied prices.
+
+The current standard out-of-scope development rate is **180 PLN net/hour**, with a one-hour minimum. Maintenance, monitoring, SLA and general technical support are scoped and priced separately.
