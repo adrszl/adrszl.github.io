@@ -55,7 +55,7 @@ The email is bilingual (Polish/English) and includes the recommended package, it
 - Online ordering: **9,900 PLN net**
 - Custom restaurant platform: **from 29,900 PLN net**
 
-Prices are not rendered on the public website. The signup form requires explicit consent for the Revenue Studio newsletter and personalized offer.
+Package and standard add-on prices are displayed publicly on the restaurant page and in the configurator. The signup form remains an optional way to receive the personalized offer by email and requires explicit consent for the Revenue Studio newsletter and personalized offer.
 
 ## Production verification
 
@@ -67,6 +67,6 @@ Prices are not rendered on the public website. The signup form requires explicit
 
 ## Restaurant add-on pricing
 
-The internal source of truth for add-ons and out-of-package work is [ADDON-PRICING.md](./ADDON-PRICING.md). The public page must not display these prices. The Cloudflare Worker resolves recommendations from its own allowlisted catalogue and includes the relevant price or range in the personalized email; it does not trust browser-supplied prices.
+The internal source of truth for add-ons and out-of-package work is [ADDON-PRICING.md](./ADDON-PRICING.md). The public page and configurator display the approved standard prices. The Cloudflare Worker independently resolves recommendations from its own allowlisted catalogue and includes the relevant price or range in the personalized email; it does not trust browser-supplied prices.
 
 The current standard out-of-scope development rate is **180 PLN net/hour**, with a one-hour minimum. Maintenance, monitoring, SLA and general technical support are scoped and priced separately.
