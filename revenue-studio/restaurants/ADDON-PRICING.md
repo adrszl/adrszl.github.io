@@ -1,6 +1,6 @@
 # Revenue Studio — restaurant add-on and out-of-scope price list
 
-> Internal commercial reference. Prices are net PLN, one-time implementation fees unless stated otherwise. Do not render prices publicly on the portfolio; disclose the base package and relevant add-ons in the personalized email after newsletter signup. VAT is added as applicable.
+> Public and internal price list. Prices are net PLN, one-time implementation fees unless stated otherwise. Package prices and standard add-on prices are displayed on the public restaurant page and in the configurator. Relevant selections are also repeated in the personalized email. VAT is added as applicable.
 
 ## Base packages (unchanged)
 
@@ -66,9 +66,9 @@
 9. Ongoing maintenance, monitoring, SLA and general technical support are intentionally excluded from this catalogue; they have separate checklist items and will receive a separate offer.
 10. These are starting prices for standard, verified implementations. Unknown APIs, unsupported plugins, custom business rules and unclear source data require a paid discovery or an individual estimate.
 
-## Email disclosure
+## Public disclosure and email
 
-The public page continues to hide package and add-on prices behind the newsletter CTA. The personalized email may show:
+The public page displays all three starting package prices and the standard add-on catalogue. The configurator repeats the selected package price and shows price estimates for relevant add-ons. The personalized email repeats the selected package and relevant add-on prices. It may show:
 - the selected base package and its price;
 - only the add-ons relevant to the user's configurator choices, with price or price range;
 - a reminder that final scope and third-party compatibility must be confirmed before a binding quote;
