@@ -16,16 +16,17 @@ const addonCatalog = {
 };
 function buildRecommendations(selection, pl) {
   const result = [];
-  const add = key => {
+  const add = (key, note = '') => {
     const item = addonCatalog[key];
-    if (item) result.push({ label: pl ? item.pl : item.en, price: pl ? item.price : item.priceEn });
+    if (item) result.push({ label: pl ? item.pl : item.en, price: pl ? item.price : item.priceEn, note });
   };
   if (selection.materials === 'some' || selection.materials === 'help') add('copy');
   if (selection.materials === 'help') add('brand');
   const packageKey = selection.recommendedPackage;
   const menu = String(selection.menu || '');
-  if (menu === '41-100' && (packageKey === 'website' || packageKey === 'ordering')) add('menu');
-  if (menu === 'over-100') add('menu');
+  if (menu === '41-100' && packageKey === 'website') add('menu', pl ? 'Pakiet Website obejmuje 40 pozycji; dopłata dotyczy kolejnych.' : 'The Website package includes 40 items; the add-on applies to items above that limit.');
+  if (menu === '41-100' && packageKey === 'ordering') add('menu', pl ? 'Pakiet Online Ordering obejmuje 60 pozycji; dopłata dotyczy pozycji powyżej 60 — potwierdzimy dokładną liczbę przed wyceną.' : 'Online Ordering includes 60 items; the add-on applies above 60 — we will confirm the exact quantity before quoting.');
+  if (menu === 'over-100') add('menu', pl ? 'Przy menu powyżej 100 pozycji przygotujemy dokładną wycenę po sprawdzeniu struktury i wariantów.' : 'For menus above 100 items, we will quote after reviewing the structure and modifiers.');
   const fulfilment = Array.isArray(selection.fulfilment) ? selection.fulfilment : [];
   if (fulfilment.includes('tableorder') && packageKey !== 'platform') add('table');
   if (fulfilment.includes('reservation') && packageKey !== 'platform') add('reservations');
