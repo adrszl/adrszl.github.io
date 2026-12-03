@@ -1765,3 +1765,94 @@ a.info-item {
         text-align: justify;
     }
 }
+
+/* Revenue Studio location pages dropdown */
+.nav-menu .nav-dropdown {
+    position: relative;
+}
+.nav-menu .nav-dropdown__trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.nav-menu .nav-dropdown__chevron {
+    font-size: 16px;
+    line-height: 1;
+    transition: transform .2s ease;
+}
+.nav-menu .nav-dropdown:hover .nav-dropdown__chevron,
+.nav-menu .nav-dropdown:focus-within .nav-dropdown__chevron {
+    transform: rotate(180deg);
+}
+.nav-menu .nav-submenu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 50%;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    min-width: 210px;
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+    background: rgba(18, 18, 24, .97);
+    border: 1px solid rgba(125, 92, 255, .35);
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, .38);
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 8px);
+    transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+}
+.nav-menu .nav-dropdown:hover .nav-submenu,
+.nav-menu .nav-dropdown:focus-within .nav-submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+.nav-menu .nav-submenu li {
+    width: 100%;
+    margin: 0;
+}
+.nav-menu .nav-submenu a {
+    display: block;
+    padding: 12px 16px;
+    border-radius: 7px;
+    white-space: nowrap;
+    font-size: 12px;
+}
+.nav-menu .nav-submenu a::before {
+    display: none;
+}
+.nav-menu .nav-submenu a:hover,
+.nav-menu .nav-submenu a:focus-visible {
+    color: var(--text-primary);
+    background: rgba(125, 92, 255, .16);
+}
+@media (max-width: 768px) {
+    .nav-menu .nav-dropdown {
+        width: 100%;
+        margin: 10px 0;
+    }
+    .nav-menu .nav-dropdown__trigger {
+        justify-content: center;
+    }
+    .nav-menu .nav-submenu {
+        position: static;
+        left: auto;
+        min-width: 0;
+        width: min(280px, 90%);
+        margin: 8px auto 0;
+        padding: 4px 10px;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        background: rgba(255, 255, 255, .035);
+    }
+    .nav-menu .nav-submenu a {
+        padding: 10px 14px;
+        font-size: 14px;
+        text-transform: none;
+    }
+}
