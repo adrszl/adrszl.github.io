@@ -176,3 +176,19 @@ setLang(initial);
 
 copy.en.localSeoArea="Our team is present in Poznań and Luboń for face-to-face meetings. We deliver projects across Poland and worldwide, with European travel by the CEO/CTO at our own expense and travel elsewhere arranged at the client’s expense.";copy.pl.localSeoArea="Nasz zespół jest obecny w Poznaniu i Luboniu, dlatego bez problemu spotykamy się z klientami twarzą w twarz. Projekty realizujemy w całej Polsce i na świecie; jako CEO i CTO dojeżdżam w dowolne miejsce w Europie na własny koszt, a poza Europą — na koszt klienta.";copy.en.localSeoPoznanLink="Web development in Poznań ↗";copy.pl.localSeoPoznanLink="Tworzenie stron internetowych w Poznaniu ↗";copy.en.localSeoLubonLink="Web development in Luboń ↗";copy.pl.localSeoLubonLink="Tworzenie stron internetowych w Luboniu ↗";
 setLang(initial);
+
+
+copy.en.activeProjectsEyebrow="CURRENT OPPORTUNITIES";copy.pl.activeProjectsEyebrow="AKTUALNE MOŻLIWOŚCI WSPÓŁPRACY";
+copy.en.activeProjectsTitle="Projects we're <em>currently working on.</em>";copy.pl.activeProjectsTitle="Aktualnie prowadzone <em>projekty.</em>";
+copy.en.activeProjectsLead="Explore Revenue Studio's current sales initiatives and opportunities to work with our team.";copy.pl.activeProjectsLead="Poznaj aktualne inicjatywy sprzedażowe Revenue Studio i możliwości współpracy z naszym zespołem.";
+copy.en.activeProject1Title="Sales & Business Development Partner";copy.pl.activeProject1Title="Partner ds. sprzedaży i rozwoju biznesu";
+copy.en.activeProject1Text="Work with sales partners to grow our web services and bring new B2B clients on board.";copy.pl.activeProject1Text="Współpraca z partnerami sprzedażowymi w rozwoju usług webowych i pozyskiwaniu nowych klientów B2B.";
+copy.en.activeProject2Title="Sales Agents Wanted — Commission-Based";copy.pl.activeProject2Title="Szukamy agentów sprzedaży — model prowizyjny";
+copy.en.activeProject2Text="We're looking for independent agents to reach businesses that need websites and digital solutions.";copy.pl.activeProject2Text="Poszukujemy samodzielnych agentów, którzy pomogą docierać do firm potrzebujących stron i rozwiązań cyfrowych.";
+copy.en.activeProject3Title="Full-Cycle Sales Representative";copy.pl.activeProject3Title="Przedstawiciel ds. kompleksowej sprzedaży";
+copy.en.activeProject3Text="Grow software development sales across the UK, US and Germany — from first contact through to closing.";copy.pl.activeProject3Text="Rozwój sprzedaży usług software development na rynkach UK, USA i Niemiec — od pierwszego kontaktu po finalizację.";
+copy.en.activeProject4Title="Web Development & WooCommerce Partner";copy.pl.activeProject4Title="Partner ds. stron internetowych i WooCommerce";
+copy.en.activeProject4Text="Independent sales partnership focused on bringing in clients for websites and WooCommerce stores.";copy.pl.activeProject4Text="Niezależna współpraca partnerska w zakresie pozyskiwania klientów na strony internetowe i sklepy WooCommerce.";
+copy.en.activeProjectOpen="View opportunity";copy.pl.activeProjectOpen="Zobacz projekt";
+copy.en.activeProjectsNote="Each card opens the full opportunity on the external platform.";copy.pl.activeProjectsNote="Kliknięcie kafelka otwiera pełne ogłoszenie na zewnętrznej platformie.";
+setLang(initial);
