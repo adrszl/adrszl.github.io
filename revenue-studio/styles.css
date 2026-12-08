@@ -182,3 +182,20 @@ button:active,a.btn:active,.package-cta:active,.builder-submit:active,.preset-ca
   main,.wrap,header,.hero,.two,.approach,.three,.product,.contact,.product--tool,.tool-visual,.tool-window{min-width:0;max-width:100%}
   img,svg,video,canvas{max-width:100%}
 }
+
+
+/* Active opportunities — current sales and partner recruitment projects. */
+.active-projects{padding-top:82px;padding-bottom:88px}
+.active-projects__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+.active-project-card{position:relative;display:flex;flex-direction:column;min-height:265px;padding:25px 27px 23px;border:1px solid #ffffff19;border-radius:13px;background:radial-gradient(ellipse at 100% 0%,#7925aa25,transparent 48%),linear-gradient(145deg,#171020,#0c0812);color:#f5edff;text-decoration:none;overflow:hidden;transition:transform .22s ease,border-color .22s ease,background .22s ease,box-shadow .22s ease}
+.active-project-card:hover{transform:translateY(-5px);border-color:#9c61c4;background:radial-gradient(ellipse at 100% 0%,#8d35c638,transparent 52%),linear-gradient(145deg,#1d122a,#0c0812);box-shadow:0 18px 42px #0005,0 0 25px #8b19ff13}
+.active-project-card:focus-visible{outline:2px solid #d69bff;outline-offset:4px}
+.active-project-card__meta{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#c18be7;font:600 9px 'Space Grotesk',sans-serif;letter-spacing:.13em}
+.active-project-card__number{color:#766581}
+.active-project-card__icon{display:grid;place-items:center;width:39px;height:39px;margin:24px 0 14px;border:1px solid #704795;border-radius:10px;background:#8b19ff1c;color:#dbb4fa;font-size:21px}
+.active-project-card h3{max-width:480px;margin:0 0 10px;font:600 clamp(18px,2vw,22px)/1.25 'Space Grotesk',sans-serif;letter-spacing:-.035em}
+.active-project-card p{max-width:520px;margin:0 0 22px;color:#b8aec5;font-size:13px;line-height:1.75}
+.active-project-card__link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid #ffffff14;color:#d4a3ff;font-size:12px;font-weight:700}
+.active-projects__note{margin:18px 0 0;color:#91849e;font-size:11px;text-align:center}
+@media(max-width:680px){.active-projects{padding-top:58px;padding-bottom:62px}.active-projects__grid{grid-template-columns:1fr;gap:12px;margin-top:25px}.active-project-card{min-height:245px;padding:22px}}
+@media(prefers-reduced-motion:reduce){.active-project-card{transition:none}.active-project-card:hover{transform:none}}
