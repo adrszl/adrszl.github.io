@@ -10,6 +10,9 @@ The Cloudflare Worker is connected to this repository. Its production build conf
 - Root directory: `workers/alicja-birthday`
 - Install command: `npm install`
 - Deploy command: `npx wrangler deploy`
+- Build variable: `SKIP_DEPENDENCY_INSTALL=1` (set for both Preview and Production builds)
+
+**Important for this monorepo:** Workers Builds automatically runs `npm clean-install` before the configured build command. The latest Preview log shows that automatic install running against the repository-root lockfile, which is out of sync with the root `package.json`; the build therefore fails before the Worker commands run. Set the build variable `SKIP_DEPENDENCY_INSTALL=1` in Cloudflare under Settings → Builds → Variables and secrets, separately for **Previews Base** and **Production**. This disables only Cloudflare's automatic dependency installation. The configured Build command `npm install` must remain in place; it will then run from the Worker root directory and install this Worker's dependencies. Do not add this variable as a Worker runtime variable or secret.
 
 The Worker package is self-contained in this directory. Do not set the root directory to `/` while using the commands above, and do not add a second `cd workers/alicja-birthday` to either command. A commit to the configured production branch triggers a production build; a pull request triggers a preview build. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
 
