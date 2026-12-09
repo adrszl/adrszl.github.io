@@ -13,6 +13,8 @@ The Cloudflare Worker is connected to this repository. Its production build conf
 
 The Worker package is self-contained in this directory. Do not set the root directory to `/` while using the commands above, and do not add a second `cd workers/alicja-birthday` to either command. A commit to the configured production branch triggers a production build; a pull request triggers a preview build. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
 
+After changing Cloudflare Preview build settings, push a new commit to this pull request branch to request a fresh Preview build. The previous build result is not retroactively rerun with the updated settings. Confirm the new build's root directory, install/deploy commands and final deployment status in Cloudflare before merging.
+
 ## Manual deploy (alternative)
 
 If Git integration is unavailable, run these commands from this directory:
