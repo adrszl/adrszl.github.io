@@ -1,5 +1,5 @@
 name = "alicja-20-birthday-gate"
-main = "src/index.js"
+main = "workers/alicja-birthday/src/index.js"
 compatibility_date = "2026-12-09"
 compatibility_flags = ["nodejs_compat"]
 
