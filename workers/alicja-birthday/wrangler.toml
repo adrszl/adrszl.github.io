@@ -1,0 +1,19 @@
+name = "alicja-20-birthday-gate"
+main = "src/index.js"
+compatibility_date = "2026-12-09"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "ALICJA_KV"
+id = "082278b711bb48c18c7e2901764f7f7c"
+
+[vars]
+RP_ID = "adrszl.github.io"
+ORIGIN = "https://adrszl.github.io"
+RP_NAME = "Alicja — 20 urodziny"
+
+[previews]
+
+[[previews.kv_namespaces]]
+binding = "ALICJA_KV"
+id = "082278b711bb48c18c7e2901764f7f7c"
