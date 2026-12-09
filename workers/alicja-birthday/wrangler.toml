@@ -3,6 +3,11 @@ main = "src/index.js"
 compatibility_date = "2026-12-09"
 compatibility_flags = ["nodejs_compat"]
 
+# Required by "npx wrangler preview".
+# Keep empty until a dedicated, non-production Preview KV namespace
+# and Preview-only secrets are provisioned.
+previews = {}
+
 [[kv_namespaces]]
 binding = "ALICJA_KV"
 id = "082278b711bb48c18c7e2901764f7f7c"
@@ -11,9 +16,3 @@ id = "082278b711bb48c18c7e2901764f7f7c"
 RP_ID = "adrszl.github.io"
 ORIGIN = "https://adrszl.github.io"
 RP_NAME = "Alicja — 20 urodziny"
-
-# Required by "npx wrangler preview".
-# Keep this empty until a dedicated, non-production Preview KV namespace
-# and Preview-only secrets are provisioned. Never point branch Previews
-# at the production birthday-message namespace.
-previews = {}
