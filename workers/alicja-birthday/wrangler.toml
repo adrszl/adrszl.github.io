@@ -4,7 +4,7 @@ compatibility_date = "2026-12-09"
 compatibility_flags = ["nodejs_compat"]
 [[kv_namespaces]]
 binding = "ALICJA_KV"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "082278b711bb48c18c7e2901764f7f7c"
 [vars]
 RP_ID = "adrszl.github.io"
 ORIGIN = "https://adrszl.github.io"
