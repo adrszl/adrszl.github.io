@@ -27,3 +27,11 @@ The static birthday page is at `/alicja-20/`; the Cloudflare Worker protects the
 - Admin requires two independent factors: a password and TOTP. All secrets are Cloudflare Worker secrets, never frontend values.
 - Static files and page source are public. Only the birthday message API response is gated. Do not put private photos or secrets in the static directory.
 - The Worker is not deployed by a GitHub change. Configure KV, secrets and deploy separately. Test both iPhone passkey and admin TOTP flows after deployment.
+
+## Cloudflare Git integration
+The Worker source lives in this directory. For a Cloudflare Workers Git build from the repository root, use:
+- Root directory: `/`
+- Build command: `cd workers/alicja-birthday && npm install`
+- Deploy command: `cd workers/alicja-birthday && npx wrangler deploy`
+
+A new commit on the configured production branch is required to trigger the first Git-connected build after connecting the repository. Runtime KV bindings and secrets must already exist in the Worker environment.
