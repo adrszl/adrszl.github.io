@@ -1,4 +1,5 @@
-import {generateRegistrationOptions,verifyRegistrationResponse,generateAuthenticationOptions,verifyAuthenticationResponse,isoBase64URL} from "@simplewebauthn/server";
+import {generateRegistrationOptions,verifyRegistrationResponse,generateAuthenticationOptions,verifyAuthenticationResponse} from "@simplewebauthn/server";
+import {isoBase64URL} from "@simplewebauthn/server/helpers";
 
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const random=()=>{const bytes=new Uint8Array(32);crypto.getRandomValues(bytes);return isoBase64URL.fromBuffer(bytes)};
