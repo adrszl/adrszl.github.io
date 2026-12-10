@@ -54,7 +54,12 @@
 .pom-right{position:absolute;right:2%;top:36%;margin:0}
 .stetho{top:0}
 .driving-car{right:8%;bottom:2%}
-.pasta-rain{position:absolute;left:34%;bottom:1%;display:flex;flex-wrap:wrap;justify-content:center;gap:7px;width:min(34%,230px);transform:rotate(-8deg);animation:pasta-drift 5.2s ease-in-out infinite}
+.pasta-rain{position:absolute;display:flex;flex-wrap:wrap;justify-content:center;gap:7px;width:104px;opacity:.88;pointer-events:none;animation:pasta-drift 5.2s ease-in-out infinite}
+.pasta-top-left{left:22%;top:9%;transform:rotate(-16deg);animation-delay:-.8s}
+.pasta-top-right{right:22%;top:12%;transform:rotate(12deg);animation-delay:-2.1s}
+.pasta-mid-left{left:19%;top:49%;transform:rotate(18deg);animation-delay:-3.3s}
+.pasta-mid-right{right:19%;top:49%;transform:rotate(-12deg);animation-delay:-1.4s}
+.pasta-bottom{left:36%;bottom:1%;width:min(30%,220px);transform:rotate(-8deg);animation-delay:-2.7s}
 .pasta-piece{display:block;width:24px;height:16px;border:6px solid #d9aa55;border-left-color:#f0d18a;border-bottom-color:#e8c273;border-radius:55% 48% 52% 48%;filter:drop-shadow(0 3px 2px #8b683320);transform:rotate(var(--tilt,0deg))}
 .pasta-piece:nth-child(3n){--tilt:38deg}
 .pasta-piece:nth-child(3n + 1){--tilt:-24deg}
@@ -72,7 +77,12 @@
   .pom-left{left:-3%;top:39%}
   .pom-right{right:-3%;top:39%}
   .driving-car{right:1%;bottom:1%}
-  .pasta-rain{left:27%;bottom:0;width:44%;gap:5px}
+  .pasta-rain{width:76px;gap:5px}
+  .pasta-top-left{left:18%;top:13%}
+  .pasta-top-right{right:18%;top:13%}
+  .pasta-mid-left{left:13%;top:50%}
+  .pasta-mid-right{right:13%;top:50%}
+  .pasta-bottom{left:30%;bottom:0;width:40%}
   .pasta-piece{width:19px;height:13px;border-width:5px}
 }
 @media(prefers-reduced-motion:reduce){.pasta-rain{animation:none!important}}
