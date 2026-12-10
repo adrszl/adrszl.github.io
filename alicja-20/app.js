@@ -6,19 +6,20 @@ function serialize(c){return{id:c.id,rawId:enc(c.rawId),type:c.type,response:{cl
 async function api(path,body={},session){const h={"Content-Type":"application/json"};if(session)h.Authorization="Bearer "+session;const r=await fetch(API+path,{method:"POST",headers:h,body:JSON.stringify(body)}),d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.error||"Nie udało się połączyć z usługą dostępu.");return d}
 function fail(m){error.textContent=m;error.hidden=false}
 async function content(session){const d=await api("/api/content",{},session);sessionStorage.setItem(key,session);$("message").innerHTML=d.messageHtml;gate.hidden=true;surprise.hidden=false}
-let previewHeight=0,previewObserver;
+let previewHeightSent=false;
 function reportPreviewHeight(){
- if(!adminPreview||window.parent===window)return;
+ if(!adminPreview||window.parent===window||previewHeightSent)return;
  const shell=document.querySelector(".shell");
- const height=Math.ceil(Math.max(shell?.scrollHeight||0,shell?.getBoundingClientRect().height||0,document.body.scrollHeight));
- if(height===previewHeight)return;
- previewHeight=height;
+ if(!shell)return;
+ const height=Math.ceil(Math.max(shell.scrollHeight,shell.getBoundingClientRect().height));
+ if(!Number.isFinite(height)||height<500||height>12000)return;
+ previewHeightSent=true;
  window.parent.postMessage({type:"alicja-admin-preview-height",height},location.origin);
 }
-function observePreviewHeight(){
+async function observePreviewHeight(){
  if(!adminPreview||window.parent===window)return;
- // The preview is content-sized. Viewport-based min-heights create a feedback
- // loop: parent iframe height -> 100svh -> measured height -> iframe height.
+ // Make the preview intrinsically content-sized. Never observe iframe viewport
+ // changes: resizing the parent iframe must not trigger another measurement.
  document.documentElement.classList.add("admin-preview");
  document.body.classList.add("admin-preview");
  document.documentElement.style.minHeight="0";
@@ -27,13 +28,17 @@ function observePreviewHeight(){
  if(shell)shell.style.minHeight="0";
  const surprise=document.getElementById("surprise");
  if(surprise){surprise.style.minHeight="0";surprise.style.flex="0 0 auto"}
+ if(document.fonts?.ready)await document.fonts.ready;
+ const images=[...document.images];
+ await Promise.all(images.map(img=>{
+  if(img.complete)return Promise.resolve();
+  return new Promise(resolve=>{
+   img.addEventListener("load",resolve,{once:true});
+   img.addEventListener("error",resolve,{once:true});
+  });
+ }));
+ await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
  reportPreviewHeight();
- if("ResizeObserver"in window){
-  previewObserver=new ResizeObserver(()=>requestAnimationFrame(reportPreviewHeight));
-  if(shell)previewObserver.observe(shell);
-  if(document.body)previewObserver.observe(document.body);
- }
- window.addEventListener("load",()=>requestAnimationFrame(reportPreviewHeight),{once:true});
 }
 async function loadAdminPreview(){const session=sessionStorage.getItem(adminKey);if(!session)throw Error("Brak aktywnej sesji administratora.");const d=await api("/api/admin/content",{},session);$("message").innerHTML=d.messageHtml;gate.hidden=true;surprise.hidden=false;observePreviewHeight()}
 function denyAdminPreview(){gate.hidden=true;surprise.hidden=true;const notice=document.createElement("main");notice.style.cssText="min-height:100vh;display:grid;place-items:center;padding:32px;text-align:center;color:#625455;font:14px 'DM Sans',sans-serif;background:#f7efe9";notice.textContent="Podgląd administratora jest dostępny wyłącznie po zalogowaniu do panelu 2FA.";document.body.appendChild(notice);if(window.parent!==window)window.parent.postMessage({type:"alicja-admin-preview-error"},location.origin)}
