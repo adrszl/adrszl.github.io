@@ -8,12 +8,14 @@ The Cloudflare Worker is connected to this repository. Its production build conf
 
 - Production branch: `master`
 - Root directory: `workers/alicja-birthday`
-- Install command: `npm install`
+- Build command: leave empty (there is no separate application compilation step)
 - Deploy command: `npx wrangler deploy`
 
-The Worker package is self-contained in this directory. Do not set the root directory to `/` while using the commands above, and do not add a second `cd workers/alicja-birthday` to either command. A commit to the configured production branch triggers a production build; a pull request triggers a preview build. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
+The Worker package is self-contained in this directory. Do not set the root directory to `/` while using the commands above, and do not add a second `cd workers/alicja-birthday` to either command. Cloudflare installs the project dependencies before running the build/deploy commands. A commit to the configured production branch triggers a production build; a pull request triggers a preview build.
 
-After changing Cloudflare Preview build settings, push a new commit to this pull request branch to request a fresh Preview build. The previous build result is not retroactively rerun with the updated settings. Confirm the new build's root directory, install/deploy commands and final deployment status in Cloudflare before merging.
+Worker Previews require Wrangler `4.135.0` or later. This package pins that minimum version in `devDependencies`; keep it at or above that version. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
+
+After changing Cloudflare Preview build settings, push a new commit to this pull request branch to request a fresh Preview build. The previous build result is not retroactively rerun with the updated settings. Confirm the new build's root directory, deploy command, Wrangler version and final deployment status in Cloudflare before merging.
 
 ## Manual deploy (alternative)
 
