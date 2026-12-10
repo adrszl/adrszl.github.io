@@ -49,7 +49,7 @@ Do not use a manual Dashboard Hello World deployment as a substitute for deployi
 ## Production runtime configuration
 
 1. Create production KV: `npx wrangler kv namespace create ALICJA_KV`.
-2. Put the returned production namespace ID in the top-level `[[kv_namespaces]]) block in `wrangler.toml`.
+2. Put the returned production namespace ID in the top-level `[[kv_namespaces]]` block in `wrangler.toml`.
 3. Set the recipient invitation secret: `npx wrangler secret put INVITE_TOKEN`.
 4. Set an independent administrator password: `npx wrangler secret put ADMIN_PASSWORD`.
 5. Generate a unique Base32 TOTP secret (at least 160 random bits) offline, then set it with `npx wrangler secret put ADMIN_TOTP_SECRET`. Do not commit any secret to Git.
