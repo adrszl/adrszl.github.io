@@ -19,6 +19,8 @@ function observePreviewHeight(){
  if(!adminPreview||window.parent===window)return;
  // The preview is content-sized. Viewport-based min-heights create a feedback
  // loop: parent iframe height -> 100svh -> measured height -> iframe height.
+ document.documentElement.classList.add("admin-preview");
+ document.body.classList.add("admin-preview");
  document.documentElement.style.minHeight="0";
  document.body.style.minHeight="0";
  const shell=document.querySelector(".shell");
