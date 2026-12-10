@@ -115,3 +115,9 @@
   body:has(#gate:not([hidden])) .gate .intro{margin:12px 0 16px}
   body:has(#gate:not([hidden])) .gate .hint{margin-top:10px}
 }
+
+
+/* Admin iframe preview must size to content, not to its own viewport. */
+html.admin-preview,body.admin-preview{min-height:0!important;height:auto!important}
+body.admin-preview .shell{min-height:0!important;height:auto!important}
+body.admin-preview .surprise{min-height:0!important;flex:0 0 auto!important}
