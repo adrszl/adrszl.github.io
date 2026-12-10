@@ -4,18 +4,19 @@ The static birthday page is at `/alicja-20/`; the Cloudflare Worker protects the
 
 ## Cloudflare Git build
 
-The Cloudflare Worker is connected to this repository. Its production build configuration must be:
+The Cloudflare Worker is connected to this repository. Its build configuration should be:
 
 - Production branch: `master`
 - Root directory: `workers/alicja-birthday`
-- Build command: leave empty (there is no separate application compilation step)
+- Build command: leave empty (this Worker has no separate framework build step)
 - Deploy command: `npx wrangler deploy`
+- Preview command: `npx wrangler preview`
 
-The Worker package is self-contained in this directory. Do not set the root directory to `/` while using the commands above, and do not add a second `cd workers/alicja-birthday` to either command. Cloudflare installs the project dependencies before running the build/deploy commands. A commit to the configured production branch triggers a production build; a pull request triggers a preview build.
+Do not set the root directory to `/` while using these commands, and do not add a second `cd workers/alicja-birthday`. Workers Builds runs the optional build command, then the deploy command; pull requests to non-production branches use the Preview command and Preview settings.
 
-Worker Previews require Wrangler `4.135.0` or later. This package pins that minimum version in `devDependencies`; keep it at or above that version. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
+Worker Previews require Wrangler `4.135.0` or later. This package pins that minimum version in `devDependencies`; the build uses the version installed from this package. Keep it at or above that version. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
 
-After changing Cloudflare Preview build settings, push a new commit to this pull request branch to request a fresh Preview build. The previous build result is not retroactively rerun with the updated settings. Confirm the new build's root directory, deploy command, Wrangler version and final deployment status in Cloudflare before merging.
+After changing Cloudflare build settings, save them and trigger a new build. Cloudflare applies updated settings to the next build; retrying a build also uses the settings that exist when the retry starts. Confirm the root directory, deploy/preview commands, build API token and final deployment status in Cloudflare before merging.
 
 ## Manual deploy (alternative)
 
