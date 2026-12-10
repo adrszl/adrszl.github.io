@@ -93,3 +93,25 @@
 .surprise-audio .audio-note{margin:10px 0 0;line-height:1.7}
 .surprise-audio .audio-note a{color:var(--rose-dark);font-weight:700;text-underline-offset:3px}
 @media(max-width:600px){.surprise-audio{margin-top:24px}.surprise-audio iframe{height:240px}}
+
+
+/* Mobile login viewport stability: keep the Face ID gate centered without
+   forcing a page taller than the visible iPhone viewport. */
+@media(max-width:600px){
+  html,body{width:100%;min-height:100%;overflow-x:hidden}
+  body:has(#gate:not([hidden])){height:100svh;min-height:100svh;overflow:hidden;overscroll-behavior-y:none}
+  body:has(#gate:not([hidden])) .shell{height:100svh;min-height:100svh;overflow:hidden;padding-top:max(14px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+  body:has(#gate:not([hidden])) .gate{flex:1;min-height:0;padding:clamp(16px,4svh,34px) 0;justify-content:center}
+  body:has(#gate:not([hidden])) .gate .eyebrow{margin-bottom:clamp(14px,3svh,26px)}
+  body:has(#gate:not([hidden])) .gate .lock-mark{width:62px;height:62px;margin-bottom:clamp(14px,3svh,24px)}
+  body:has(#gate:not([hidden])) .gate h1{font-size:clamp(46px,12vw,64px)}
+  body:has(#gate:not([hidden])) .gate .intro{margin:clamp(14px,3svh,25px) 0 clamp(18px,4svh,32px);line-height:1.7}
+  body:has(#gate:not([hidden])) footer{flex-shrink:0}
+}
+@media(max-width:600px) and (max-height:700px){
+  body:has(#gate:not([hidden])) .gate{padding:10px 0}
+  body:has(#gate:not([hidden])) .gate .eyebrow{margin-bottom:12px}
+  body:has(#gate:not([hidden])) .gate .lock-mark{width:54px;height:54px;margin-bottom:12px}
+  body:has(#gate:not([hidden])) .gate .intro{margin:12px 0 16px}
+  body:has(#gate:not([hidden])) .gate .hint{margin-top:10px}
+}
