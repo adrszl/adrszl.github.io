@@ -8,15 +8,34 @@ The Cloudflare Worker is connected to this repository. Its build configuration s
 
 - Production branch: `master`
 - Root directory: `workers/alicja-birthday`
-- Build command: leave empty (this Worker has no separate framework build step)
+- Build command: `npm install` (the Builds variable `SKIP_DEPENDENCY_INSTALL=1` disables Cloudflare's automatic dependency installation)
 - Deploy command: `npx wrangler deploy`
 - Preview command: `npx wrangler preview`
 
-Do not set the root directory to `/` while using these commands, and do not add a second `cd workers/alicja-birthday`. Workers Builds runs the optional build command, then the deploy command; pull requests to non-production branches use the Preview command and Preview settings.
+Do not set the root directory to `/` while using these commands, and do not add a second `cd workers/alicja-birthday`. Pull requests use the Preview command and Preview settings; production deploys use the Deploy command and Production settings.
 
-Worker Previews require Wrangler `4.135.0` or later. This package pins that minimum version in `devDependencies`; the build uses the version installed from this package. Keep it at or above that version. A successful GitHub Actions run does not prove that the Cloudflare Worker deployed: verify the Cloudflare build and deployment status separately.
+Worker Previews require Wrangler `4.135.0` or later. This package pins that minimum version in `devDependencies`. `preview_urls = true` is set in `wrangler.toml`; keep it enabled. Preview URLs must also be enabled in the Cloudflare dashboard.
 
-After changing Cloudflare build settings, save them and trigger a new build. Cloudflare applies updated settings to the next build; retrying a build also uses the settings that exist when the retry starts. Confirm the root directory, deploy/preview commands, build API token and final deployment status in Cloudflare before merging.
+## Isolate Preview data before testing API routes
+
+Production KV namespace is intentionally bound only to the production Worker. Do not copy its ID into the `[previews]` section.
+
+Create a separate Preview KV namespace:
+
+```sh
+npx wrangler kv namespace create ALICJA_KV_PREVIEW
+```
+
+Copy the returned ID into `workers/alicja-birthday/wrangler.toml`:
+
+```toml
+[previews]
+[[previews.kv_namespaces]]
+binding = "ALICJA_KV"
+id = "PASTE_THE_NEW_PREVIEW_NAMESPACE_ID_HERE"
+```
+
+Commit the real namespace ID (it is an identifier, not a secret). Do not use the production KV ID for Preview. Until this separate namespace is configured, Preview deployments may build, but API routes requiring `ALICJA_KV` are not ready for functional testing.
 
 ## Manual deploy (alternative)
 
@@ -27,17 +46,16 @@ If Git integration is unavailable, run these commands from this directory:
 
 Do not use a manual Dashboard Hello World deployment as a substitute for deploying this Worker source.
 
-## Runtime configuration
+## Production runtime configuration
 
-1. Create KV: `npx wrangler kv namespace create ALICJA_KV`.
-2. Put the returned namespace ID in `wrangler.toml`.
-3. Configure the `ALICJA_KV` binding in the Worker environment.
-4. Set the recipient invitation secret: `npx wrangler secret put INVITE_TOKEN`.
-5. Set an independent administrator password: `npx wrangler secret put ADMIN_PASSWORD`.
-6. Generate a unique Base32 TOTP secret (at least 160 random bits) offline, then set it with `npx wrangler secret put ADMIN_TOTP_SECRET`. Do not commit any secret to Git.
-7. Add the TOTP secret to an authenticator app on your own phone (e.g. Aegis, 2FAS or Google Authenticator), account label `Alicja Birthday Admin`. Store recovery material securely.
-8. Copy the deployed `workers.dev` URL into the `API` constant in both `../../alicja-20/app.js` and `../../alicja-20/admin.js`, then publish the static site.
-9. Make the QR point to `https://adrszl.github.io/alicja-20/#invite=YOUR_INVITE_TOKEN`. Give it directly to Alicja. On her iPhone, open in Safari and activate passkey. Rotate/remove `INVITE_TOKEN` immediately after activation.
+1. Create production KV: `npx wrangler kv namespace create ALICJA_KV`.
+2. Put the returned production namespace ID in the top-level `[[kv_namespaces]]) block in `wrangler.toml`.
+3. Set the recipient invitation secret: `npx wrangler secret put INVITE_TOKEN`.
+4. Set an independent administrator password: `npx wrangler secret put ADMIN_PASSWORD`.
+5. Generate a unique Base32 TOTP secret (at least 160 random bits) offline, then set it with `npx wrangler secret put ADMIN_TOTP_SECRET`. Do not commit any secret to Git.
+6. Add the TOTP secret to an authenticator app on your own phone (e.g. Aegis, 2FAS or Google Authenticator), account label `Alicja Birthday Admin`. Store recovery material securely.
+7. Copy the deployed `workers.dev` URL into the `API` constant in both `../../alicja-20/app.js` and `../../alicja-20/admin.js`, then publish the static site.
+8. Make the QR point to `https://adrszl.github.io/alicja-20/#invite=YOUR_INVITE_TOKEN`. Give it directly to Alicja. On her iPhone, open in Safari and activate passkey. Rotate/remove `INVITE_TOKEN` immediately after activation.
 
 ## Admin 2FA
 
