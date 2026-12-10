@@ -1,0 +1,34 @@
+name: Validate Alicja Worker bundle
+
+on:
+  pull_request:
+    paths:
+      - "workers/alicja-birthday/**"
+      - ".github/workflows/alicja-worker-validation.yml"
+  push:
+    branches:
+      - chore/trigger-alicja-worker-build
+    paths:
+      - "workers/alicja-birthday/**"
+      - ".github/workflows/alicja-worker-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  worker-dry-run:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: workers/alicja-birthday
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: workers/alicja-birthday/package.json
+      - name: Install Worker dependencies
+        run: npm install --no-audit --no-fund
+      - name: Validate Wrangler configuration and bundle
+        run: npx wrangler deploy --dry-run --outdir /tmp/alicja-worker-dry-run
