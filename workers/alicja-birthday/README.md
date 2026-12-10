@@ -44,6 +44,8 @@ Do not use a manual Dashboard Hello World deployment as a substitute for deployi
 - Open `https://adrszl.github.io/alicja-20/admin.html`.
 - Login requires the server-side `ADMIN_PASSWORD` and a current six-digit TOTP code from the authenticator app provisioned with `ADMIN_TOTP_SECRET`.
 - Admin session lasts 60 minutes and is stored in sessionStorage; it is separate from Alicja's passkey session.
+- After successful 2FA, the admin panel embeds the same `/alicja-20/` page in a dedicated preview mode, including its gallery, animations and birthday wishes. The embedded page retrieves its message through the existing protected `/api/admin/content` endpoint using the admin session.
+- The preview does not create, reuse or modify Alicja's passkey session. Opening the preview URL directly without a valid admin session displays an access-denied state.
 - Five failed attempts per IP are rate-limited for 15 minutes. A TOTP time step cannot be reused.
 - The admin panel is an emergency way to view the protected birthday message if the recipient passkey flow is unavailable. It does not expose admin secrets or change Alicja's registered passkey.
 - TOTP is tied to possession of the authenticator secret, not cryptographically to one physical phone. Keep the authenticator account/device secured and do not export/share the secret.
