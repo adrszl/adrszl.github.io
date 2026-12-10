@@ -42,7 +42,8 @@ window.addEventListener("message",event=>{
   if(data.type==="alicja-admin-preview-height"){
     const height=Number(data.height);
     if(Number.isFinite(height)&&height>=500&&height<=15000){
-      frame.style.height=Math.ceil(height)+"px";
+      const nextHeight=Math.ceil(height);
+      if(Math.abs(frame.offsetHeight-nextHeight)>2)frame.style.height=nextHeight+"px";
     }
   }else if(data.type==="alicja-admin-preview-error"){
     returnToLogin("Sesja administratora wygasła. Zaloguj się ponownie.");
