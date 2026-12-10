@@ -2,6 +2,7 @@ name = "alicja-20-birthday-gate"
 main = "src/index.js"
 compatibility_date = "2026-12-09"
 compatibility_flags = ["nodejs_compat"]
+preview_urls = true
 
 [[kv_namespaces]]
 binding = "ALICJA_KV"
