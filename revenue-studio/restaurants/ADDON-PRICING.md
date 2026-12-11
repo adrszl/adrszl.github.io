@@ -45,6 +45,9 @@
 
 ## Work outside the agreed package
 
+Detailed rules for one-off technical support, consultations, urgent work, approval flow and the distinction from post-launch bug support are documented in [TECHNICAL-SUPPORT-POLICY.md](./TECHNICAL-SUPPORT-POLICY.md). That policy is internal and remains subject to commercial approval before publication.
+
+
 - Standard development / configuration / change work: **180 zł net per hour**.
 - Minimum booking: **1 hour**; after the first hour, billed in 30-minute increments.
 - Additional revision round beyond the two included rounds: **450 zł**, up to 3 hours; further work at the hourly rate.
