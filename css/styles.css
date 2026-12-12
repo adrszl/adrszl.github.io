@@ -1882,3 +1882,72 @@ a.info-item {
         text-transform: none;
     }
 }
+
+
+/* Stable Revenue Studio dropdown trigger and chevron */
+.nav-menu .nav-dropdown {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu .nav-dropdown__trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.nav-menu .nav-dropdown__chevron {
+    display: inline-block;
+    flex: 0 0 7px;
+    width: 7px;
+    height: 7px;
+    margin: -3px 1px 0 0;
+    padding: 0;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    font-size: 0;
+    line-height: 0;
+    transform: rotate(45deg);
+    transform-origin: 50% 50%;
+    transition: transform .18s ease;
+    pointer-events: none;
+}
+
+.nav-menu .nav-dropdown:hover > .nav-dropdown__trigger .nav-dropdown__chevron,
+.nav-menu .nav-dropdown:focus-within > .nav-dropdown__trigger .nav-dropdown__chevron {
+    transform: rotate(225deg);
+}
+
+/* Keep the hover/focus path continuous between trigger and submenu. */
+.nav-menu .nav-submenu {
+    top: 100%;
+    padding-top: 18px;
+    background-clip: padding-box;
+    transform: translate(-50%, 6px);
+}
+
+.nav-menu .nav-dropdown:hover .nav-submenu,
+.nav-menu .nav-dropdown:focus-within .nav-submenu {
+    transform: translate(-50%, 0);
+}
+
+@media (max-width: 768px) {
+    .nav-menu .nav-dropdown {
+        display: block;
+        align-self: auto;
+    }
+
+    .nav-menu .nav-dropdown__chevron {
+        margin-top: -3px;
+    }
+
+    .nav-menu .nav-submenu {
+        top: auto;
+        padding-top: 4px;
+        transform: none;
+    }
+}
