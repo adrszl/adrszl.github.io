@@ -1,0 +1,65 @@
+/* Revenue Studio public pricing page */
+.pricing-header{height:auto;min-height:84px;gap:24px;padding:17px 0}
+.pricing-header nav{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.pricing-header nav a,.pricing-header .back{font-size:11px;color:#c5b9d3;white-space:nowrap}
+.pricing-header nav a:hover,.pricing-header .back:hover{color:#fff}
+.pricing-header__right{display:flex;align-items:center;gap:18px}
+.pricing-language{color:#9e90ad;font:600 9px 'Space Grotesk';letter-spacing:.13em;white-space:nowrap}
+.pricing-hero{position:relative;padding:100px 0 74px}
+.pricing-hero h1{max-width:900px;margin:22px 0;font-size:clamp(42px,6.3vw,76px)}
+.pricing-hero__lead{max-width:760px;color:#b8b1c7;font-size:16px;line-height:1.9}
+.pricing-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:27px}
+.pricing-tags span{padding:8px 12px;border:1px solid #573073;border-radius:6px;background:#ffffff05;color:#d7c5e7;font:600 9px 'Space Grotesk';letter-spacing:.06em}
+.pricing-notice{max-width:850px;margin:28px 0 0;padding:14px 18px;border-left:2px solid #a349df;background:#ffffff06;color:#a99fb5;font-size:12px;line-height:1.8}
+.pricing-hero__jump{display:inline-flex;align-items:center;gap:12px;margin-top:30px;color:#e3d5f0;font-size:12px;font-weight:700}
+.pricing-hero__jump span{color:#c17aff;font-size:18px}
+.pricing-toc-wrap{position:sticky;top:0;z-index:5;border-block:1px solid #ffffff12;background:#090611ec;backdrop-filter:blur(16px)}
+.pricing-toc{display:flex;align-items:center;gap:16px;min-height:58px;overflow-x:auto;white-space:nowrap}
+.pricing-toc>span{color:#987ba9;font:600 8px 'Space Grotesk';letter-spacing:.14em}
+.pricing-toc a{color:#b8aec5;font-size:10px}.pricing-toc a:hover{color:#fff}
+.pricing-content{padding-top:25px}
+.pricing-section{padding:70px 0 62px;border-bottom:1px solid #ffffff13;scroll-margin-top:82px}
+.pricing-section__heading{display:grid;grid-template-columns:52px 1fr;gap:18px;align-items:start;margin-bottom:28px}
+.pricing-number{display:grid;place-items:center;width:44px;height:44px;border:1px solid #63358a;border-radius:12px;background:#8b19ff18;color:#d9b6f4;font:600 13px 'Space Grotesk'}
+.pricing-section__heading .eyebrow{font-size:8px}
+.pricing-section h2,.pricing-terms h2{margin:8px 0 12px;font-size:clamp(28px,4vw,39px);line-height:1.13;letter-spacing:-.045em}
+.pricing-section__heading p{max-width:780px;margin:0;color:#a99fb5;font-size:13px;line-height:1.85}
+.price-table-wrap{overflow-x:auto;border:1px solid #342247;border-radius:12px;background:#100b19}
+.price-table{width:100%;border-collapse:collapse;min-width:680px}
+.price-table th,.price-table td{padding:15px 17px;border-bottom:1px solid #ffffff10;text-align:left;vertical-align:top}
+.price-table thead th{background:#ffffff06;color:#aa8ac2;font:600 8px 'Space Grotesk';letter-spacing:.13em;text-transform:uppercase}
+.price-table tbody th{width:34%;color:#eee4f6;font-size:12px;font-weight:600}
+.price-table td{color:#a99fb5;font-size:11px;line-height:1.7}
+.price-table td.price-value{width:22%;white-space:nowrap;color:#d7a7ff;font:600 12px 'Space Grotesk'}
+.price-table tbody tr:last-child>*{border-bottom:0}
+.price-table tbody tr:hover{background:#ffffff04}
+.pricing-packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0}
+.pricing-packages--four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pricing-package{padding:23px;border:1px solid #3a284d;border-radius:13px;background:linear-gradient(145deg,#171027,#0c0814)}
+.pricing-package.is-featured{border-color:#8f42c5;background:radial-gradient(ellipse at 90% 0%,#8b19ff2c,transparent 58%),linear-gradient(145deg,#1d1030,#0c0814)}
+.pricing-package__eyebrow{color:#bb8ce4;font:600 8px 'Space Grotesk';letter-spacing:.13em}
+.pricing-package h3{margin:13px 0 8px;font-size:18px;line-height:1.25}
+.pricing-package__price{color:#d7a7ff;font:700 23px 'Space Grotesk';letter-spacing:-.035em}
+.pricing-package__price small{font-size:10px;font-weight:500;letter-spacing:0}
+.pricing-package p{margin:13px 0 0;color:#a99fb5;font-size:11px;line-height:1.8}
+.pricing-terms{padding:78px 0 65px;scroll-margin-top:80px}
+.pricing-terms__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:25px}
+.pricing-term{padding:20px;border:1px solid #302044;border-radius:10px;background:#ffffff04}
+.pricing-term h3{margin:0 0 7px;font-size:14px}
+.pricing-term p{margin:0;color:#a99fb5;font-size:11px;line-height:1.8}
+.pricing-contact{display:flex;align-items:center;justify-content:space-between;gap:30px;margin:10px 0 80px;padding:35px;border:1px solid #63358a;border-radius:15px;background:radial-gradient(ellipse at 90% 30%,#7219ad30,transparent 50%),linear-gradient(120deg,#160d24,#0b0712)}
+.pricing-contact h2{margin:10px 0;font-size:clamp(26px,3vw,36px)}
+.pricing-contact p{max-width:650px;margin:0;color:#b8aec5;font-size:12px}
+.pricing-contact .btn{flex-shrink:0}
+.pricing-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:25px 0 35px;border-top:1px solid #ffffff12;color:#9589a5;font-size:10px}
+.pricing-footer>span{font:600 9px 'Space Grotesk';letter-spacing:.13em}
+.pricing-footer>a:last-child{color:#c9b8d7}
+@media(max-width:1020px){.pricing-header nav{display:none}.pricing-packages--four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.pricing-header{width:calc(100% - 36px);min-height:70px}.pricing-header__right{gap:10px}.pricing-header .back{display:none}.pricing-hero{padding:62px 0 55px}.pricing-section{padding:52px 0 45px}.pricing-section__heading{grid-template-columns:42px 1fr;gap:12px}.pricing-number{width:36px;height:36px}.price-table{min-width:580px}.pricing-packages,.pricing-packages--four{grid-template-columns:1fr}.pricing-terms__grid{grid-template-columns:1fr}.pricing-contact{align-items:flex-start;flex-direction:column;padding:25px;margin-bottom:55px}.pricing-footer{align-items:flex-start;flex-direction:column;gap:12px}}
+@media(prefers-reduced-motion:reduce){.pricing-toc-wrap{backdrop-filter:none}}
+
+.pricing-language{display:flex;align-items:center;gap:7px}
+.pricing-language a{color:#9e90ad}
+.pricing-language a[aria-current=page]{color:#fff}
+.pricing-language span{color:#655774}
+.pricing-hour-packs{margin-top:24px}
