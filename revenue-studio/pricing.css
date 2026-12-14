@@ -57,3 +57,9 @@
 @media(max-width:1020px){.pricing-header nav{display:none}.pricing-packages--four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.pricing-header{width:calc(100% - 36px);min-height:70px}.pricing-header__right{gap:10px}.pricing-header .back{display:none}.pricing-hero{padding:62px 0 55px}.pricing-section{padding:52px 0 45px}.pricing-section__heading{grid-template-columns:42px 1fr;gap:12px}.pricing-number{width:36px;height:36px}.price-table{min-width:580px}.pricing-packages,.pricing-packages--four{grid-template-columns:1fr}.pricing-terms__grid{grid-template-columns:1fr}.pricing-contact{align-items:flex-start;flex-direction:column;padding:25px;margin-bottom:55px}.pricing-footer{align-items:flex-start;flex-direction:column;gap:12px}}
 @media(prefers-reduced-motion:reduce){.pricing-toc-wrap{backdrop-filter:none}}
+
+.pricing-language{display:flex;align-items:center;gap:7px}
+.pricing-language a{color:#9e90ad}
+.pricing-language a[aria-current=page]{color:#fff}
+.pricing-language span{color:#655774}
+.pricing-hour-packs{margin-top:24px}
