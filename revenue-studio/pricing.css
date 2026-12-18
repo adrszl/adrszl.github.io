@@ -63,3 +63,15 @@
 .pricing-language a[aria-current=page]{color:#fff}
 .pricing-language span{color:#655774}
 .pricing-hour-packs{margin-top:24px}
+
+/* Currency selector and reference-rate note */
+.pricing-currency-control{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.pricing-currency-control label{color:#a99bb8;font:600 9px 'Space Grotesk';letter-spacing:.08em;text-transform:uppercase}
+.pricing-currency-control select{min-width:76px;padding:8px 27px 8px 10px;border:1px solid #67418a;border-radius:7px;background:#140d20;color:#f2e8fb;font:600 11px 'Space Grotesk';cursor:pointer}
+.pricing-currency-control select:focus-visible{outline:2px solid #c17aff;outline-offset:2px}
+.pricing-currency-status{max-width:850px;margin:9px 0 0;color:#9e90ad;font-size:10px;line-height:1.6}
+@media(max-width:680px){
+  .pricing-header__right{gap:9px;flex-wrap:wrap;justify-content:flex-end}
+  .pricing-currency-control label{font-size:8px}
+  .pricing-currency-control select{min-width:68px;padding:7px 22px 7px 8px}
+}
