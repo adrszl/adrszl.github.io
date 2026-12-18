@@ -146,6 +146,10 @@
   function renderPrices(currency, rates) {
     priceElements.forEach((element) => {
       const original = element.dataset.basePriceText || "";
+      if (currency === "PLN") {
+        element.textContent = original;
+        return;
+      }
       const rate = rates[currency];
       const converted = original
         .replace(/\bPLN\b/gi, "")
