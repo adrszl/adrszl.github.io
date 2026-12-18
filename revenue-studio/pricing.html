@@ -31,6 +31,15 @@
       <a href="#websites">Websites</a><a href="#ecommerce">E-commerce</a><a href="#restaurants">Restaurants</a><a href="#wordpress">WordPress</a><a href="#automation">Automation</a><a href="#software">Software</a>
     </nav>
     <div class="pricing-header__right">
+      <div class="pricing-currency-control">
+        <label for="pricing-currency">Currency</label>
+        <select id="pricing-currency" aria-label="Choose price currency">
+          <option value="PLN">PLN</option>
+          <option value="GBP">GBP</option>
+          <option value="EUR">EUR</option>
+          <option value="USD">USD</option>
+        </select>
+      </div>
       <div class="pricing-language"><a href="pricing-pl.html">PL</a><span>/</span><a href="pricing.html" aria-current="page">EN</a></div>
       <a class="back" href="en.html">← Back to Revenue Studio</a>
     </div>
@@ -41,8 +50,8 @@
       <span class="eyebrow">REVENUE STUDIO · SERVICES &amp; PRICING</span>
       <h1>Clear starting points.<br><em>Solutions built around your business.</em></h1>
       <p class="pricing-hero__lead">A practical guide to our services and starting prices — from websites and online stores to custom software, automations, integrations and ongoing technical support.</p>
-      <div class="pricing-tags"><span>One-off implementation fees</span><span>Prices in PLN, net</span><span>Tailored estimates for larger projects</span></div>
-      <p class="pricing-notice">All prices are indicative net amounts in Polish złoty (PLN). VAT is added where applicable. The final scope, timeline and fixed price are confirmed in an individual proposal.</p>
+      <div class="pricing-tags"><span>One-off implementation fees</span><span>Prices shown in the selected currency, net</span><span>Tailored estimates for larger projects</span></div>
+      <p class="pricing-notice">All prices are indicative net amounts. Converted values use the latest available reference exchange rates and are for guidance only. VAT is added where applicable. The final scope, timeline and fixed price are confirmed in an individual proposal.</p><p class="pricing-currency-status" id="pricing-currency-status" role="status" aria-live="polite">Base prices are shown in PLN. Select another currency for an indicative conversion.</p>
       <a class="pricing-hero__jump" href="#websites">Explore services <span>↓</span></a>
     </section>
 
@@ -348,7 +357,7 @@
       <section class="pricing-terms" id="terms">
         <span class="eyebrow">WORKING TOGETHER</span><h2>How pricing and delivery work</h2>
         <div class="pricing-terms__grid">
-          <article class="pricing-term"><h3>Indicative pricing</h3><p>Prices are net and shown in PLN. VAT is added where applicable. A final written proposal confirms scope, milestones, schedule and fixed price.</p></article>
+          <article class="pricing-term"><h3>Indicative pricing</h3><p>Prices are net and shown in the selected currency. VAT is added where applicable. Converted values are indicative; a final written proposal confirms scope, milestones, schedule and fixed price.</p></article>
           <article class="pricing-term"><h3>Project payments</h3><p>Standard projects are usually split 50% upfront and 50% on completion. Larger projects use milestone-based payments.</p></article>
           <article class="pricing-term"><h3>Changes and revisions</h3><p>Each project has an agreed scope. Standard website projects include two revision rounds. New requirements or a change of direction may require an additional estimate.</p></article>
           <article class="pricing-term"><h3>External costs</h3><p>Domains, hosting, premium themes/plugins, paid licences, stock-image licences, payment fees, SMS, AI/API usage, cloud infrastructure and third-party subscriptions are not included unless explicitly stated.</p></article>
@@ -368,5 +377,6 @@
   </main>
 
   <footer class="pricing-footer wrap"><a class="brand" href="./"><b>R</b> REVENUE <i>STUDIO</i></a><span>BUILD • GROW • SCALE</span><a href="en.html">Back to Revenue Studio ↗</a></footer>
+<script src="pricing-currency.js" defer></script>
 </body>
 </html>
