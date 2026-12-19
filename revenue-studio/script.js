@@ -23,12 +23,12 @@ const menu=document.querySelector(".hamb"),nav=document.querySelector("nav");men
 (() => {
  const restaurantCopy = {
   en: {
-   restaurantEyebrow:"NEW SERVICE · COMING SOON",
+   restaurantEyebrow:"RESTAURANT SERVICES",
    restaurantTitle:"Restaurant websites & online ordering.",
-   restaurantText:"We're preparing a dedicated service for restaurants — from polished websites and digital menus to online ordering and custom platforms tailored to the way each venue works.",
+   restaurantText:"Explore restaurant websites, digital menus, online ordering and custom platforms designed around the way your venue works.",
    restaurantTag1:"Restaurant websites", restaurantTag2:"Online ordering",
    restaurantTag3:"Custom platforms", restaurantStatus:"A NEW REVENUE STUDIO SERVICE",
-   restaurantComing:"COMING SOON",
+   restaurantComing:"OFFER AVAILABLE",
    restaurantExpand:"Explore the service",
    restaurantDialogEyebrow:"A CLOSER LOOK",
    restaurantDialogTitle:"A digital home for your restaurant.",
@@ -46,12 +46,12 @@ const menu=document.querySelector(".hamb"),nav=document.querySelector("nav");men
    restaurantDialogCta:"Explore restaurant services ↗"
   },
   pl: {
-   restaurantEyebrow:"NOWA USŁUGA · JUŻ WKRÓTCE",
+   restaurantEyebrow:"OFERTA DLA RESTAURACJI",
    restaurantTitle:"Strony internetowe i zamówienia online dla restauracji.",
-   restaurantText:"Przygotowujemy ofertę dla gastronomii — od dopracowanych stron i cyfrowych kart menu po systemy zamówień online oraz dedykowane platformy dopasowane do sposobu działania lokalu.",
+   restaurantText:"Poznaj strony internetowe dla restauracji, cyfrowe menu, zamówienia online oraz dedykowane platformy dopasowane do sposobu działania lokalu.",
    restaurantTag1:"Strony restauracji", restaurantTag2:"Zamówienia online",
    restaurantTag3:"Dedykowane systemy", restaurantStatus:"NOWA USŁUGA REVENUE STUDIO",
-   restaurantComing:"JUŻ WKRÓTCE",
+   restaurantComing:"OFERTA DOSTĘPNA",
    restaurantExpand:"Poznaj ofertę",
    restaurantDialogEyebrow:"ZOBACZ WIĘCEJ",
    restaurantDialogTitle:"Cyfrowa wizytówka Twojej restauracji.",
@@ -170,7 +170,7 @@ Object.assign(copy.en,restaurantExtendedCopy.en);Object.assign(copy.pl,restauran
  dialog.addEventListener("close",()=>{dialog.classList.remove("is-closing");closing=false;});
 })();
 
-copy.en.midCtaEyebrow="A GOOD NEXT STEP";copy.en.midCtaTitle="Have a project in mind? Let's shape the right solution.";copy.en.midCtaText="Tell us what you want to improve. Explore a focused solution or start a direct conversation with the team.";copy.en.midCtaBuilder="Explore our solutions ↗";copy.en.midCtaPricing="View pricing ↗";copy.pl.midCtaPricing="Zobacz cennik ↗";copy.en.midCtaContact="Start a conversation ↗";copy.pl.midCtaEyebrow="DOBRY PIERWSZY KROK";copy.pl.midCtaTitle="Masz pomysł na projekt? Dobierzmy właściwe rozwiązanie.";copy.pl.midCtaText="Opowiedz, co chcesz usprawnić. Zobacz konfigurator albo porozmawiaj bezpośrednio z naszym zespołem.";copy.pl.midCtaBuilder="Poznaj nasze rozwiązania ↗";copy.pl.midCtaContact="Porozmawiajmy o projekcie ↗";
+copy.en.midCtaEyebrow="A GOOD NEXT STEP";copy.en.midCtaTitle="Have a project in mind? Let's shape the right solution.";copy.en.midCtaText="Tell us what you want to improve. Explore a focused solution or start a direct conversation with the team.";copy.en.midCtaBuilder="Explore restaurant solutions ↗";copy.en.midCtaPricing="View pricing ↗";copy.pl.midCtaPricing="Zobacz cennik ↗";copy.en.midCtaContact="Start a conversation ↗";copy.pl.midCtaEyebrow="DOBRY PIERWSZY KROK";copy.pl.midCtaTitle="Masz pomysł na projekt? Dobierzmy właściwe rozwiązanie.";copy.pl.midCtaText="Opowiedz, co chcesz usprawnić. Zobacz konfigurator albo porozmawiaj bezpośrednio z naszym zespołem.";copy.pl.midCtaBuilder="Poznaj ofertę dla restauracji ↗";copy.pl.midCtaContact="Porozmawiajmy o projekcie ↗";
 
 setLang(initial);
 
