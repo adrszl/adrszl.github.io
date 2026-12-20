@@ -192,3 +192,25 @@ copy.en.activeProject4Text="Independent sales partnership focused on bringing in
 copy.en.activeProjectOpen="View opportunity";copy.pl.activeProjectOpen="Zobacz projekt";
 copy.en.activeProjectsNote="Each card opens the full opportunity on the external platform.";copy.pl.activeProjectsNote="Kliknięcie kafelka otwiera pełne ogłoszenie na zewnętrznej platformie.";
 setLang(initial);
+
+
+/* Paid alert feed offer — bilingual announcement and mailing-list CTA. */
+copy.en.feedEyebrow="NEW SERVICE · PILOT IN PREPARATION";
+copy.en.feedTitle="Paid alert feed — a focused signal, delivered.";
+copy.en.feedText="We're preparing a paid feed of carefully selected alerts. The pilot will validate three sample alerts with a small group of 3–5 recipients before the service opens more widely.";
+copy.en.feedTag1="3 sample alerts";
+copy.en.feedTag2="3–5 pilot recipients";
+copy.en.feedTag3="Early access updates";
+copy.en.feedStatus="A NEW REVENUE STUDIO OFFER";
+copy.en.feedComing="PILOT IN PREPARATION";
+copy.en.feedCta="Join the mailing list ↗";
+copy.pl.feedEyebrow="NOWA USŁUGA · PRZYGOTOWUJEMY PILOTAŻ";
+copy.pl.feedTitle="Płatny feed alertów — ważne informacje bez szumu.";
+copy.pl.feedText="Przygotowujemy płatny feed starannie wyselekcjonowanych alertów. W pilotażu przetestujemy 3 przykładowe alerty z niewielką grupą 3–5 odbiorców, zanim udostępnimy usługę szerzej.";
+copy.pl.feedTag1="3 przykładowe alerty";
+copy.pl.feedTag2="3–5 odbiorców testowych";
+copy.pl.feedTag3="Powiadomienie o starcie";
+copy.pl.feedStatus="NOWA OFERTA REVENUE STUDIO";
+copy.pl.feedComing="PRZYGOTOWUJEMY PILOTAŻ";
+copy.pl.feedCta="Zapisz się na listę mailingową ↗";
+setLang(initial);
