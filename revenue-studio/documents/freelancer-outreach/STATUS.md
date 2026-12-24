@@ -64,3 +64,42 @@ Wszystkie poniższe kontakty otrzymały status **SENT** na podstawie jednoznaczn
 - Nie ustawiaj follow-upu, dopóki Adrian nie poda preferowanego interwału albo nie upłynie uzgodniony termin.
 - Informacje od Adriana oddzielaj od faktów potwierdzonych na publicznym profilu Freelancer.com.
 
+
+
+---
+
+## Aktualizacja — 2026-12-24
+
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-24.md  
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-24.md  
+**Źródło aktualizacji:** poprzedni rejestr 2026-12-23, dostępny kontekst automatyzacji i karta Trello Freelancer — kandydaci i wiadomości — 2026-12-23.
+
+### Podsumowanie na 2026-12-24
+- Potwierdzone wiadomości wysłane przez Adriana: **12** — bez zmian względem 2026-12-23.
+- Odpowiedzi z potwierdzoną treścią: **0 w dostępnych materiałach**; skrzynka nie była dostępna, więc rzeczywisty stan odpowiedzi jest nieznany.
+- Follow-upy do wykonania: **0**; zachowano decyzję Adriana „czekamy na odpowiedzi”.
+- Aktywne negocjacje: **0**.
+- Szkice niewysłane / brak potwierdzenia: **13** — James R. z poprzedniego raportu + 12 nowych szkiców z 2026-12-24.
+- Nowi kandydaci nie zostali oznaczeni jako kontaktowani.
+
+### Nowe szkice DRAFT z 2026-12-24
+- James R. — https://www.freelancer.com/u/jamesartist1 — DRAFT; wysłanie niepotwierdzone.
+- Tomislav S. — https://www.freelancer.com/u/tomastamenic99 — DRAFT; wysłanie niepotwierdzone.
+- Punit N. — https://www.freelancer.com/u/punit691986 — DRAFT; wysłanie niepotwierdzone.
+- Can Karahan — https://www.freelancer.com/u/cankarahan97 — DRAFT; wysłanie niepotwierdzone.
+- Mark T. — MarkTal — https://www.freelancer.com/u/MarkTal — DRAFT; wysłanie niepotwierdzone.
+- Adnan K. — https://www.freelancer.com/u/adnank30 — DRAFT; wysłanie niepotwierdzone.
+- Jessica — https://www.freelancer.com/u/jessicaejele14 — DRAFT; wysłanie niepotwierdzone.
+- Saba Ehsan — https://www.freelancer.com/u/sabaehsan — DRAFT; wysłanie niepotwierdzone.
+- Tanzil Islam — https://www.freelancer.com/u/tanzilislam0294 — DRAFT; wysłanie niepotwierdzone.
+- Kersten — https://www.freelancer.com/u/kersten7 — DRAFT; wysłanie niepotwierdzone.
+- Laura — larigar — https://www.freelancer.com/u/larigar — DRAFT; wysłanie niepotwierdzone.
+- Blanca Dzaebel — https://www.freelancer.com/u/BlancaDzaebel — DRAFT; wysłanie niepotwierdzone.
+- Naseeb A. — https://www.freelancer.com/u/naseeb1995 — DRAFT; wysłanie niepotwierdzone.
+
+### Historia zmian statusu
+- **2026-12-24:** brak dowodu na zmianę statusu 12 kontaktów SENT; statusy zachowane. Odpowiedzi pozostają nieznane, nie oznaczono ich jako „brak odpowiedzi”.
+- **2026-12-24:** dodano 12 nowych rekordów DRAFT na podstawie dzisiejszego publicznego researchu; żaden nie jest uznany za kontakt wysłany.
+- Karta Trello [Freelancer — kandydaci i wiadomości — 2026-12-23](https://trello.com/c/agLtR4Kf/276-freelancer-kandydaci-i-wiadomo%C5%9Bci-2026-12-23) nie miała nowych komentarzy ani aktywności po 2026-12-23 09:48 UTC.
+
+Pełny snapshot 2026-12-24 zawiera wszystkich 25 znanych rekordów: 12 SENT i 13 DRAFT. Nie mamy dostępu do prywatnej skrzynki Freelancer.com, dlatego nie twierdzimy, że sprawdzono odpowiedzi na żywo.
