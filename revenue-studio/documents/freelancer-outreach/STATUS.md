@@ -1,21 +1,21 @@
 # Revenue Studio — Freelancer outreach status
 
-**Stan na:** 2026-12-23 (Europe/Warsaw)  
-**Ostatnia aktualizacja:** 2026-12-23 — po potwierdzeniu Adriana i otrzymaniu zrzutu ekranu z listą rozmów.  
+**Stan na:** 2026-12-26 (Europe/Warsaw)  
+**Ostatnia aktualizacja:** 2026-12-26 — dopisano 8 szkiców DRAFT; 12 SENT bez zmiany, odpowiedzi nieznane z powodu braku dostępu do skrzynki.  
 **Źródło statusów:** potwierdzenie Adriana w rozmowie + zrzut ekranu rozmów Freelancer.com.  
-**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-23.md  
-**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-23.md
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-26.md  
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-26.md
 
 ## Podsumowanie stanu
 
 | Metryka | Liczba |
 |---|---:|
 | Wiadomości potwierdzone jako wysłane przez Adriana | **12** |
-| Odpowiedzi otrzymane i potwierdzone treścią | **0** |
+| Odpowiedzi otrzymane i potwierdzone treścią | **0 w dostępnych danych; rzeczywisty stan nieznany** |
 | Follow-upy do wykonania teraz | **0** |
 | Aktywne negocjacje | **0** |
 | Kontakty oczekujące na odpowiedź | **12** |
-| Szkice przygotowane, ale niewysłane / brak potwierdzenia wysłania | **1** |
+| Szkice przygotowane, ale niewysłane / brak potwierdzenia wysłania | **28** |
 
 **Aktualny etap:** pierwsza fala wiadomości została wysłana. Czekamy na odpowiedzi. Nie ustawiono jeszcze terminów follow-upu — Adrian nie wskazał interwału, a wiadomości są świeże.
 
