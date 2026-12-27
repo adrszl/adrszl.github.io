@@ -170,3 +170,36 @@ Wszystkie powyższe pozostają DRAFT — samo przygotowanie wiadomości nie ozna
 - **2026-12-26:** dodano 8 nowych rekordów DRAFT na podstawie publicznych profili/propozycji Freelancer. Nie wykonano żadnych działań na platformie.
 - Karta Trello odczytana; brak nowych komentarzy. Ostatnia aktywność karty: 2026-12-25 20:46 UTC.
 
+
+
+---
+
+## Aktualizacja — 2026-12-27
+
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-27.md  
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-27.md  
+**Źródła:** STATUS.md i snapshot 2026-12-26, raport/karta Trello 2026-12-26, bieżące publiczne profile i portfolio Freelancer.com.
+
+### Stan na 2026-12-27
+- Potwierdzone wysłane: **12 SENT** — bez zmian; ostatnie potwierdzenie Adriana 2026-12-23.
+- Odpowiedzi: **0 potwierdzonych treścią w dostępnych danych; rzeczywisty stan nieznany** — brak dostępu do prywatnej skrzynki.
+- Follow-upy: **0**; zachowana decyzja „czekamy na odpowiedzi”.
+- Negocjacje: **0**.
+- Szkice DRAFT: **33** — 28 poprzednich + 5 nowych z 2026-12-27.
+- Łącznie znane rekordy: **45** (12 SENT + 33 DRAFT).
+
+### Nowe szkice DRAFT z 2026-12-27
+- Mohammad Abdur Rahman (@Tanmoy236) — https://www.freelancer.com/u/Tanmoy236 — DRAFT; nowy profil, szkic w raporcie 2026-12-27, wysłanie niepotwierdzone; score 84%.
+- Muhammad I. (@muhammadi476) — https://www.freelancer.com/u/muhammadi476 — DRAFT; nowy profil, szkic w raporcie 2026-12-27, wysłanie niepotwierdzone; score 73%.
+- Abdullah S. (@abdullahsajid897) — https://www.freelancer.com/u/abdullahsajid897 — DRAFT; nowy profil, szkic w raporcie 2026-12-27, wysłanie niepotwierdzone; score 68%.
+- Abdul (@abdul001479) — https://www.freelancer.com/u/abdul001479 — DRAFT; nowy profil, szkic w raporcie 2026-12-27, wysłanie niepotwierdzone; score 56%.
+- Toufiq (@Arefringe) — https://www.freelancer.com/u/Arefringe — DRAFT; nowy profil, szkic w raporcie 2026-12-27, wysłanie niepotwierdzone; score 52%.
+
+### Informacje od Adriana / Trello
+- **2026-12-26:** karta Trello wskazuje, że Dahl8888 ma negatywną recenzję dotyczącą porzucenia projektu; status warunkowy, nie unconditional shortlist.
+- **2026-12-26:** Smith (@dvcontact) ma profil głównie software/AI/automation; sales-first niepotwierdzone, status HOLD do wyjaśnienia tożsamości i dowodów sprzedaży.
+- **2026-12-27:** karta z raportem 2026-12-26 nie zawiera komentarzy; brak nowych decyzji Adriana w dostępnych danych.
+
+### Historia zmian
+- **2026-12-27:** zachowano 12 SENT i 28 wcześniejszych DRAFT bez zmian; dodano 5 nowych DRAFT. Brak dostępu do skrzynki nie jest traktowany jako brak odpowiedzi.
+- Nie wysłano wiadomości, bidów ani zaproszeń na Freelancer.com.
