@@ -1,3 +1,11 @@
+# Bieżący stan — 2026-12-28 (Europe/Warsaw)
+
+**Stan aktualny:** 12 SENT; odpowiedzi potwierdzone treścią: 0 w dostępnych danych (rzeczywisty stan nieznany); 0 FOLLOW-UP DUE; 0 NEGOTIATING; 36 DRAFT; 48 rekordów łącznie.
+**Ostatnia aktualizacja:** 2026-12-28 — dodano 3 szkice DRAFT; statusy SENT zachowane bez zmiany.
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-28.md
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-28.md
+**Odpowiedzi:** nieznane — prywatna skrzynka Freelancer.com niedostępna; brak dostępu nie oznacza braku odpowiedzi.
+
 # Revenue Studio — Freelancer outreach status
 
 **Stan na:** 2026-12-26 (Europe/Warsaw)  
@@ -203,3 +211,33 @@ Wszystkie powyższe pozostają DRAFT — samo przygotowanie wiadomości nie ozna
 ### Historia zmian
 - **2026-12-27:** zachowano 12 SENT i 28 wcześniejszych DRAFT bez zmian; dodano 5 nowych DRAFT. Brak dostępu do skrzynki nie jest traktowany jako brak odpowiedzi.
 - Nie wysłano wiadomości, bidów ani zaproszeń na Freelancer.com.
+
+---
+
+## Aktualizacja — 2026-12-28
+
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-28.md  
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-28.md  
+**Źródła:** poprzedni STATUS.md i snapshot 2026-12-27, publiczne profile i portfolio Freelancer.com, karta Trello Freelancer — kandydaci i wiadomości — 2026-12-27.
+
+### Stan na 2026-12-28
+- Potwierdzone wysłane: **12 SENT** — bez zmian; ostatnie potwierdzenie Adriana 2026-12-23.
+- Odpowiedzi: **0 potwierdzonych treścią w dostępnych danych; rzeczywisty stan nieznany** — brak dostępu do prywatnej skrzynki.
+- Follow-upy: **0**; zachowana decyzja „czekamy na odpowiedzi”.
+- Negocjacje: **0**.
+- Szkice DRAFT: **36** — 33 poprzednie + 3 nowe z 2026-12-28.
+- Łącznie znane rekordy: **48** (12 SENT + 36 DRAFT).
+
+### Nowe szkice DRAFT z 2026-12-28
+- Victor Uzochukwu (@victoruzochukwu5) — https://www.freelancer.com/u/victoruzochukwu5 — DRAFT; wysłanie niepotwierdzone; score 63%.
+- Naveed Q. (@naveedali0188) — https://www.freelancer.com/u/naveedali0188 — DRAFT; wysłanie niepotwierdzone; score 64%.
+- Protovo Solutions LLP (@protovosolutions) — https://www.freelancer.com/u/protovosolutions — DRAFT; wysłanie niepotwierdzone; score 56%.
+
+### Informacje od Adriana / Trello
+- **2026-12-26:** Dahl8888 — negatywna recenzja dotycząca porzucenia projektu; pozostaje warunkowa.
+- **2026-12-26:** Smith (@dvcontact) — profil głównie software/AI/automation, sprzedaż niepotwierdzona; HOLD.
+- **2026-12-28:** odczytano bieżącą kartę raportu 2026-12-27 i tablicę Freelancer; nie znaleziono nowszych decyzji/komentarzy od Adriana po ostatnim raporcie.
+
+### Historia zmian
+- **2026-12-28:** 12 SENT zachowano bez zmiany; dodano 3 rekordy DRAFT. Nie sprawdzono prywatnej skrzynki i nie oznaczono odpowiedzi jako brak.
+- Nie wysłano wiadomości, bidów ani zaproszeń; nie wykonano działań na Freelancer.com.
