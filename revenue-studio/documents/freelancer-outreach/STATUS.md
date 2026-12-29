@@ -241,3 +241,34 @@ Wszystkie powyższe pozostają DRAFT — samo przygotowanie wiadomości nie ozna
 ### Historia zmian
 - **2026-12-28:** 12 SENT zachowano bez zmiany; dodano 3 rekordy DRAFT. Nie sprawdzono prywatnej skrzynki i nie oznaczono odpowiedzi jako brak.
 - Nie wysłano wiadomości, bidów ani zaproszeń; nie wykonano działań na Freelancer.com.
+
+
+---
+
+## Aktualizacja — 2026-12-29
+
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-29.md  
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-29.md  
+**Źródła:** STATUS.md i snapshot 2026-12-28, publiczne profile i portfolio Freelancer.com, karta Trello Freelancer — kandydaci i wiadomości — 2026-12-23 oraz karta Revenue Studio #244.
+
+### Stan na 2026-12-29
+- Potwierdzone wysłane: **12 SENT** — bez zmian; ostatnie potwierdzenie Adriana z 2026-12-23.
+- Odpowiedzi: **0 potwierdzonych treścią w dostępnych danych; rzeczywisty stan nieznany** — prywatna skrzynka niedostępna.
+- Follow-upy: **0**; zachowana decyzja „czekamy na odpowiedzi”.
+- Negocjacje: **0**.
+- Szkice DRAFT: **39** — 36 poprzednich + 3 nowe z 2026-12-29.
+- Łącznie znane rekordy: **51** (12 SENT + 39 DRAFT).
+
+### Nowe szkice DRAFT z 2026-12-29
+- Chetan (@ChetanJanani) — https://www.freelancer.com/u/ChetanJanani — DRAFT; score 72%.
+- Sakline Mostakim (@sakline00) — https://www.freelancer.com/u/sakline00 — DRAFT; score 63%.
+- Egunleti Precious (@Preshygold1) — https://www.freelancer.com/u/Preshygold1 — DRAFT; score 58%.
+
+### Informacje od Adriana / Trello
+- 2026-12-26: Dahl8888 ma negatywną recenzję dotyczącą porzucenia projektu; pozostaje warunkowy.
+- 2026-12-26: Smith (@dvcontact) ma profil głównie software/AI/automation; sprzedaż niepotwierdzona, HOLD.
+- 2026-12-29: sprawdzono kartę #276 oraz kartę #244. Dostępne komentarze na #244 kończą się 2026-12-26 i dotyczą technicznego audytu Revenue Studio; brak nowych decyzji o kandydatach, wysłanych wiadomościach lub odpowiedziach.
+
+### Historia zmian
+- 2026-12-29: 12 SENT zachowano bez zmiany; dodano 3 DRAFT. Nie uzyskano nowego dowodu wysłania ani treści odpowiedzi.
+- Nie wysłano wiadomości, bidów ani zaproszeń; nie wykonano działań na Freelancer.com.
