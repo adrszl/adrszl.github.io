@@ -1,9 +1,9 @@
-# Bieżący stan — 2026-12-28 (Europe/Warsaw)
+# Bieżący stan — 2026-12-29 (Europe/Warsaw)
 
-**Stan aktualny:** 12 SENT; odpowiedzi potwierdzone treścią: 0 w dostępnych danych (rzeczywisty stan nieznany); 0 FOLLOW-UP DUE; 0 NEGOTIATING; 36 DRAFT; 48 rekordów łącznie.
-**Ostatnia aktualizacja:** 2026-12-28 — dodano 2 szkice DRAFT; statusy SENT zachowane bez zmiany.
-**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-28.md
-**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-28.md
+**Stan aktualny:** 12 SENT; odpowiedzi potwierdzone treścią: 0 w dostępnych danych (rzeczywisty stan nieznany); 0 FOLLOW-UP DUE; 0 NEGOTIATING; 38 DRAFT; 50 rekordów łącznie.
+**Ostatnia aktualizacja:** 2026-12-29 — dodano 2 szkice DRAFT; statusy SENT zachowane bez zmiany.
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-29.md
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-29.md
 **Odpowiedzi:** nieznane — prywatna skrzynka Freelancer.com niedostępna; brak dostępu nie oznacza braku odpowiedzi.
 
 # Revenue Studio — Freelancer outreach status
