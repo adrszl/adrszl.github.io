@@ -3,7 +3,7 @@
 **Stan aktualny:** 12 SENT; odpowiedzi potwierdzone treścią: 0 w dostępnych danych (rzeczywisty stan nieznany); 0 FOLLOW-UP DUE; 0 NEGOTIATING; 41 DRAFT; 53 rekordy łącznie.
 **Ostatnia aktualizacja:** 2026-12-30 — dodano 3 szkice DRAFT; statusy SENT zachowane bez zmiany.
 **Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-30.md
-**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-29.md
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-30.md
 **Odpowiedzi:** nieznane — prywatna skrzynka Freelancer.com niedostępna; brak dostępu nie oznacza braku odpowiedzi.
 
 # Revenue Studio — Freelancer outreach status
