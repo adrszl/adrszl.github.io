@@ -302,3 +302,31 @@ Wszystkie powyższe pozostają DRAFT — samo przygotowanie wiadomości nie ozna
 ### Historia zmian
 - 2026-12-30: 12 SENT zachowano bez zmiany; dodano 3 DRAFT. Nie uzyskano nowego dowodu wysłania ani treści odpowiedzi.
 - Nie wysłano wiadomości, bidów ani zaproszeń; nie wykonano działań na Freelancer.com.
+
+
+---
+
+## Aktualizacja — 2026-12-31
+
+**Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-31.md  
+**Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-31.md  
+**Źródła:** STATUS.md i snapshot 2026-12-30, publiczne profile Freelancer.com, karta Trello 294 „Freelancer — outreach | 53 SENT / 0 DRAFT”, jej checklista „Outreach — 41/41 SENT” oraz plik READY-TO-SEND-2026-12-30.md.
+
+### Stan przyjęty na 2026-12-31
+- **53 SENT:** 12 z pierwszej fali potwierdzonych przez Adriana 2026-12-23 oraz 41 pozycji oznaczonych COMPLETE na checkliście Trello 294 z 2026-12-30.
+- **0 REPLIED potwierdzonych treścią w dostępnych danych; rzeczywisty stan nieznany** — brak dostępu do prywatnej skrzynki.
+- **0 FOLLOW-UP DUE**; nie ustawiano follow-upów.
+- **0 NEGOTIATING**.
+- **2 DRAFT:** Muhammad (@SK0345) i Abhinandan (@AdStar360), nowe szkice z 2026-12-31.
+- **55 rekordów łącznie.**
+
+### Zmiany statusu — 2026-12-30, odczytane 2026-12-31
+- 41 rekordów z wcześniejszego stanu DRAFT zostało oznaczonych COMPLETE na checkliście „Outreach — 41/41 SENT” na karcie Trello 294; nazwa karty brzmi „53 SENT / 0 DRAFT”. Przyjęto zmianę 41 DRAFT → SENT.
+- Lista 41 osób: James R. (@jamesartist1), Tomislav S. (@tomastamenic99), Punit N. (@punit691986), Can Karahan (@cankarahan97), Mark T. (@MarkTal), Adnan K. (@adnank30), Jessica (@jessicaejele14), Saba Ehsan (@sabaehsan), Tanzil Islam (@tanzilislam0294), Kersten (@kersten7), Laura (@larigar), Blanca Dzaebel (@BlancaDzaebel), Naseeb A. (@naseeb1995), Ohanwe (@ohanwe), Anton (@antonp90), ValentinaGreen01 (@valentinagreen01), VW6474973VW (@vw6474973vw), TVinodK (@TVinodK), Lonystal (@Lonystal), digitalm535 (@digitalm535), Dahl8888 (@Dahl8888), Smith (@dvcontact), Usman (@usmant57), Julian (@Julian29), Muhammad (@muhamms6), mascotindia123 (@mascotindia123), Juan Esteban (@juanestebana17), Somrat (@somrat776), Mohammad Abdur Rahman (@Tanmoy236), Muhammad I. (@muhammadi476), Abdullah S. (@abdullahsajid897), Abdul (@abdul001479), Toufiq (@Arefringe), Victor Uzochukwu (@victoruzochukwu5), Naveed Q. (@naveedali0188), Protovo Solutions LLP (@protovosolutions), Chetan (@ChetanJanani), Sakline Mostakim (@sakline00), Harneet A. (@harneetarora), Snehil Gupta (@rokr167), Muhammad I. / IbrahimB2B (@ibrahimb2b).
+- **Konflikt źródeł:** opis karty 294 oraz READY-TO-SEND-2026-12-30.md mówią o 10 SENT + 31 DRAFT, ale tytuł checklisty, 41 pozycji COMPLETE i nazwa karty wskazują 41 SENT. Przyjęto checklistę i nazwę karty jako nowszy tracker operacyjny; 41 statusów oznaczono jako średnia pewność i wymagające ręcznej kontroli. Nie ukrywać tej rozbieżności.
+- 2026-12-31: dodano 2 nowe DRAFT — SK0345 i AdStar360; brak potwierdzenia wysłania.
+
+### Historia zmian
+- 2026-12-31: 41 rekordów DRAFT → SENT na podstawie checklisty Trello 294; 12 wcześniejszych SENT zachowano; dodano 2 DRAFT.
+- Nie uzyskano treści odpowiedzi; prywatna skrzynka Freelancer niedostępna.
+- Nie wysłano żadnej wiadomości, bidu ani zaproszenia w tym uruchomieniu.
