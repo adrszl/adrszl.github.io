@@ -1,6 +1,6 @@
-# Bieżący stan — 2026-12-30 (Europe/Warsaw)
+# Bieżący stan — 2027-01-01 (Europe/Warsaw)
 
-**Stan aktualny:** 12 SENT; odpowiedzi potwierdzone treścią: 0 w dostępnych danych (rzeczywisty stan nieznany); 0 FOLLOW-UP DUE; 0 NEGOTIATING; 41 DRAFT; 53 rekordy łącznie.
+**Stan aktualny:** 53 SENT (provisional; konflikt źródeł opisany poniżej); odpowiedzi potwierdzone treścią: 0 w dostępnych danych (rzeczywisty stan nieznany); 0 FOLLOW-UP DUE; 0 NEGOTIATING; 3 DRAFT; 56 rekordów łącznie.
 **Ostatnia aktualizacja:** 2026-12-30 — dodano 3 szkice DRAFT; statusy SENT zachowane bez zmiany.
 **Raport kandydatów:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2026-12-30.md
 **Snapshot dzienny:** https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2026-12-30.md
@@ -330,3 +330,15 @@ Wszystkie powyższe pozostają DRAFT — samo przygotowanie wiadomości nie ozna
 - 2026-12-31: 41 rekordów DRAFT → SENT na podstawie checklisty Trello 294; 12 wcześniejszych SENT zachowano; dodano 2 DRAFT.
 - Nie uzyskano treści odpowiedzi; prywatna skrzynka Freelancer niedostępna.
 - Nie wysłano żadnej wiadomości, bidu ani zaproszenia w tym uruchomieniu.
+
+
+---
+
+## Aktualizacja — 2027-01-01
+
+- Dodano Hamza Nauman (@hamzanauman955), https://www.freelancer.com/u/hamzanauman955 jako **DRAFT**; szkic przygotowany, wysłanie niepotwierdzone.
+- W bieżącym stanie zachowano 53 SENT jako prowizoryczny licznik operacyjny z raportu 2026-12-31 oraz 3 DRAFT; 56 rekordów łącznie.
+- **Konflikt źródeł pozostaje otwarty:** karta Trello 294 ma tytuł „53 SENT / 0 DRAFT” i aktywność 41 ukończonych pozycji checklisty przez Adriana, ale opis karty i READY-TO-SEND-2026-12-30.md mówią o 10 SENT + 31 DRAFT; razem z wcześniejszymi 12 SENT daje to alternatywnie 22 SENT + 31 DRAFT przed dopisaniem nowych szkiców. Nie ma jednoznacznego dowodu, że wszystkie 41 pozycji oznaczało faktycznie wysłane wiadomości. Nie przepisano historycznych statusów; 53 SENT pozostaje oznaczone jako provisional.
+- Odpowiedzi: nieznane, ponieważ prywatna skrzynka Freelancer.com nie była dostępna.
+- Raport kandydatów: https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-candidates/2027-01-01.md
+- Snapshot: https://github.com/adrszl/adrszl.github.io/blob/master/revenue-studio/documents/freelancer-outreach/2027-01-01.md
